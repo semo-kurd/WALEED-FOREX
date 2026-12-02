@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T10:36:47.237852+00:00",
+  "updated_at": "2026-12-02T08:13:36.474382+00:00",
   "source": "Google News RSS",
   "translation": "MyMemory (automated, when available)",
   "items": [
@@ -18,6 +18,34 @@
       "published_at": "Mon, 30 Nov 2026 10:46:03 GMT"
     },
     {
+      "title_ar": "النفط يواصل خسائره والذهب يرتفع - عرب 48",
+      "title_en": "Oil continues to decline and gold rises - Arab 48",
+      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQOEJoSkI2bkp3cUxYZzNkb3JlZ2dOdjFWRl9vVlc2SzVQUTFxNmxfcTk4dXp3djVERUV4cDVxaGRFNGNmRjVkTjFEbDgwRFdadXdzWVRvd2FMWkhneXlTM1BHazc4RV9GVnJHcGFrcnRnYk5HdmlsbFJObUdNMVlRWTdoamhpdXZkN0xkc3hCczVQWlRUci1aWTRTcXRYeVFTYkRWS0hncERVUy1ETEQxTmdwNXRPUVVhNTBmbzFBYURWLXRnX2l6b1hhT0NQSzNGMzFiTHNhd2czME5nUkRPbV9CaDhWekRDX215dGJKOW9fLTlGTXlPT1lyZ0J0WlQ3VHc4dm1FUWYyclZMMXR2c2NqUXNvNEFkWVZuUE1pamZmMjdZUnMtS3g1SHQwTC1sRjM0dEJGWk9YRWdtOGRrRFR6LUF0ZTYzVWpidklxX1NsREhQSWRrdGRnN0s2T2VmUTFsU3lMdXEwZWtabElUaGpZNE80U0I2V05VWmItdkt4dFVpQkhOYlA4c3pLZGNzdU15eHJGSHlCVVZBR1QyWWs2cC1FaXdnZ3E5eHlhckF2QnZ2TzlDOG5OWdIBwANBVV95cUxPVDQ5MldWNldGNHJpdk56RWhmdHljM1FGdXdHbTRnbjg5NUU3MUUtaDVCbTVsM0J5WC1DdGhwV1hmS2h4bmVuNE9Nc3kyZlFEOVdWRUdhMWRHT1pPUG5PNWNhMVZQaWhPR2JxbjlnRjJYUzdOVjNjYmEzSlNSRkJ0X1dXWkEzTjZSVDJQVmRXZzNsT2c2eXRnSGx0dnZNcVQzU3dYblY4dUJFa2l1SzRPVVNHUEZ0SjlydllkM3JUSlZxMklWNTZDaHktWlVDeFpGQWhKemhuN3pvRkQ5a3QwZUdpamFlQUxjRmFpTkhkcGU4WkQtS3dBaTZjdmQ2Uko3Q0dGbVJicjVTNWtJcGNQREhENXhhZlViV0dYYTYwbm9QOTViNDNzaVVNb19ZTGw1WFdHaGtWTXBrbUxNMlFqWFpabWpMYUFsUFZIaDRock1LN1hfM3RQR1llTHRuenBnZWhDeVV3RF9zUlV4Wnl5dU1sR0ZkUzh3UG96MW84Q0I3cUdJa3RZbWt6MGdBc0hfaVY3LWRwYmFrSzhaOUFUcXJBZExZc2hPa1J0Z0M4ODE1azVUWFZ3N0UwWkhtbHBR?oc=5",
+      "source": "عرب 48",
+      "published_at": "Mon, 23 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title_ar": "الأسواق اليوم| استقرار النفط وارتفاع الذهب والدولار عند ذروة 19 شهرا - العربي الجديد",
+      "title_en": "Today's Markets | Stable Oil Prices, Rising Gold, and the Dollar at a 19-Month High - Al-Araby Al-Jadeed",
+      "link": "https://news.google.com/rss/articles/CBMikgRBVV95cUxOanZfVDE2Q2hobzlFWGV2NU1ocUFzNUE1R0toeXpRNzJvYkEwQWdaX0JDYzhQTFBxTTMyYlRxTGRNX1d2N0xtdXlva3lxVGwxbk5OS1JmS1dqM1RRVjFrTEI2UlJKemJqV3JabFZSYXpycFZrbzFzcWEzYnFGS19hc0JPRGJaNGNtQzM1R0UwNUlDX2ZaOFkxZWp3dTl5QjBvR2lNZXRhU0JiQk9aUFpQMWg1MGM2cV82bDVLeXZmNmd4alFXbFM3WXlZa3FTc0tQMEJHb2F3V21kbk9SVWdmRE90aExTY19JSGdxeGdNbXk5ZWd2WU5XYWNJMjZPTzFwWlNUVUc5bEdmRUR2QVJuRFdIWmZudUU4am9PUHFUejVRTWo5R1p5NGg1YzQtZlBUc19jYVVqOWFQa3lQcFloaExzeFBRdHZjTkFWUEdEZFJQSkpvZ1lydlg2RXdYd1YzQ2FHcHA0SWNOVWZfaDRKc05PbGdPMjg2T2ktZGVUWTRZRk1BSnRzaHNmXzJPb1ZkT1VBQ0tURXZEbVFaZzdfd0hJRlVsMGxzR1hMNnh1YW16djZXdkJwNFZBMkpYQVRmbWhXUDVqQlNtdS0xaWFvN0FENE5fdUZKM0N0V19uYVdoc25xcWMxSVVoYWxRNGlSQVZlMC1hSHV1ajUzNzhXaUtISzR5MFNkTU1YRUNBYXc2UdIBlwRBVV95cUxOb245S2ZXR3EtS0Y4VUR1U1g1Q05HM1BiRUNnMEtjOUNMRkNMaHM5ZVUtR2lsa29LT2NVMVFUalVMc2JrY3MtT1RFcFJneGtmRWRvX1N4UHdJckdBWURPZGptLTdmUDFpYVZ1R2xGcTNHakUxWWE3M2RMOVQ2YVlRMWpQV0pHaHZGQjI3Nzdna2lvdVZfNEI4MjB2TUhtckpHMHBJbTBNTWNka2lQYzJRZG9iNUQzY1JOcEJKMFNxTGJKQ1ZqUW9hLWtWNG5odlNmRGoxUWZYSlFVRWY5U1gycnNyVlh6SXdqRzVnZ1Nnc1MwMkZLWFFyOVdxcS1rWUtMdGxxVC1NaDN6WjRZcXRLV081S0VYMEotc1FyT1ZiVkNhVWc2b0RBaHUwTmo0OXJ5MmRDcFNKMmoyOTNDcHd4WFNDNTZtTkljQmhvR3lPY3g2ODZWbjJodjlhTURXMkwyZGJrZlNlU1A0emZaVUt0SDEtbE5PS284RXdEZlNjV0VaQk9TaWtIZVFyOVRjQ3NkMzMyNFVBUFR6UzFzbWdCaTYwUVRxZmxUQU9aXzlGTlNWMjhpRHJtd0JjSHZncmwxcTNQa1Q2bUZFVFV2VEFlSzZhamZLSEJoQ0lMQ3NKOUI5OVp2ZmNJT2VsVGdyd1dzTDl2X1VDQkVHSTRoMGdNWHNhTkV6aDByYmhIOVh3RHFVR1hKeWRr?oc=5",
+      "source": "العربي الجديد",
+      "published_at": "Thu, 19 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title_ar": "النفط يشعل مكاسب الأسهم الأمريكية رغم هبوط «إنفيديا» - صحيفة الخليج",
+      "title_en": "Oil fuels gains in U.S. stocks despite Nvidia's decline - Al Khaleej Newspaper",
+      "link": "https://news.google.com/rss/articles/CBMi6wRBVV95cUxQRWQtelpJQlJNWlVwM0dtZWpvbzhDem43V2tpVmcyTHZWSHJTVUhQRTl5UEFPOHlIdGRrdXFzODJlQ3EzTXlWV3hfX040emg3R0ZZS2ptcTUyNnRTQnNzZ3BEeXowVXluSGZRVl91Q01ybGNsb2lCeE8ySGxwSk11Q1IzZEFZSWxHNmRwMUhoZ081dW40SjlUaElTaF81el9mUWwtUk5GVzJYQ0JVTjgzX0lXV2NBZURTVldnQW5WcDF5Q0RNT1dXdGxPa2J5Y2FTRi1zMVdFLXEtVlozUkNzU2NMQWdkNi1Yd2x5dk90el94NzlUMDhtaVAweVRTdUI4V2t6RUNxMmxmQlBBYU1GYjN4Um5oT2xvcTBhVFNmd2F3VnB3Vk1zWTRMXzBibEszZU5PVlE0SkhwLXpwWWYyZi0yc0FVSnQ2Rl9zLTJTZWNpVURiUmxjejExcjZmb2FBclc1SDBQNE5uaW9tcmUxQjYtNEtWMVQ4MjV5dlJLS3lmX2duMjN5NnctMmI3ZnZMcFhNaVZSU2FpZ3pfX2FSb1p3aW5YeXZCMy1LbG8tX1ZmajBmbGM5SjhPT05lUTRMWUs5MTRHeGJZeng4SFNTTW9rSmJ6cVFzcTRZNUhyblpxRlBYcGJYSlFsM25rZFVvei05ajlPZDhMZnYwck5PVGhwMVFILS1vWm5aYXprQmw0Y29hMHNiLURyeVBCdUdUTURCZE9wSWFkX25pMzNXVGNEQzdTakR0QkhGNUlmdFVTbEpOcFpwZ2lReElHVUdQS0xPMWZTRVJhX2xoaVRFNDZpWkhERVM3SXBN?oc=5",
+      "source": "صحيفة الخليج",
+      "published_at": "Tue, 10 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title_ar": "الذهب يقفز 1.4% مع تراجع النفط وانحسار مخاوف التضخم - CNN الاقتصادية",
+      "title_en": "Gold surges 1.4% as oil declines and inflation concerns ease - CNN Business",
+      "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQNG4yY0ltaXRLakNnQVIwcmFIVnVDSDA4M2JFdGstY0t2ZTVvSGlETzY5YjZJN3dSNFlsUG5wemFrVTVOdEVXWWkxOTlDZHZyWEdoM0liX3NxaTR4WWN2N0tEeDVBY0dDTjZod05ETFh1aFJ3ZURldzk0aXBLczF6RkZPcG45WU9sX1RNSEhzRjdPSy1BUFlrQjk4aGVVRDZJcUtWSkpBNGhiWkxSczRJQ3dLNnRFbUR3dVdxYmU0Umo4elZJUEE2RVh4aklZVGprNnJHdlpCUzVaaHRTQ0RBSlFLV2p1SVV3MjBQNW5fTC01XzlTV3AzMTFXRTQxOEVob1kxNkItek5WOGJrQTg4bGJUVEZHMzA4SG9GZ3h4UHlDdGk2QXVSeFRlakVpVFVHR3FKV1hyZzFySjBtN0JkQnE5TjdVODd1YzFOYlpZSUtlU05MWll1cjlqcm5OT2xac1VieW9DckRhT0NlbkJaNXM0bWoxNGJjTzJVN3ZtcW4tdFRlUkI4aFBwWkZxNlRnT1BmMHV3UnFRRnZIVDU3RDQxS0wwWGFWeXc?oc=5",
+      "source": "CNN الاقتصادية",
+      "published_at": "Mon, 09 Nov 2026 08:00:00 GMT"
+    },
+    {
       "title_ar": "الأسواق اليوم | ارتفاع أسعار الذهب وتراجع النفط والدولار - العربي الجديد",
       "title_en": "Markets Today | Gold Prices Rise, Oil and Dollar Decline - Al-Araby Al-Jadeed",
       "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxPZ1ZIRTdxdUFWNDc0WDhMOUpkVzktZUtiemY2blhJLXJiazR4OHhhd0FxZmhleXpqcUFCV0dYZk1OMGtSdm9yV2ZvREZOWV9HZy16MWczN044dkpHUWlYcEdQNGJxdXZwQ09SdkhjTUNXRWlTbDRiQkFEZ2F0TDdRNk56Q3Jva3NGTklvUUJfUnpmeE1zRG10LVJnTFQ0V3VIdnJqT01WRmVNUHpLUkFIUjg5UFJFVXNQYndkVFJLOTRKcEdfRlBISTdKc3VNN2RjdlhyZmtjYzJPNEpMVWFQMnM3ZVU4SEhSM0lEVlczSE9tNHJyMG9yZkJoR3FCWDU3eFItc0kySEwxY1p4WlZOUGVXSENiSTZBeUlCeXNLaDgwY2UxdDZZam95SEQ3WFBFNGJ6cTc0WGlRWnMzd21SRG9HQTh2bUZaN04wQWRpd3h2MTQ3aFN1Mk5wWGJ4RThpNko4NjIySXppcml6WVY0TzdvSEVwU243WVVleWd2MU5QdjRiUWVBLTF1aFJfakxNMVBfQjRpUlRxX1AwN3VvUHdlMWFmdHk2Q0szclZ1cktHQ1lsaF9yRG9vdUlwRUpyemFGVjR6TEhvNFHSAdADQVVfeXFMUG10SFc1enVrcTZLdWlwZEFpTy1hY1piRF9tY1JCdUphTldnTHZQMXNmX3Q5OXpKZzczNms2OFdDaDR2TlRyTTV6WEoyUGtyaEtsdWtEOFNIUDdUbzVndHViUzBBN3JzdWdzcnJZS1FSUEZIZGlMQkRuU3B0UDlqSFNtV09zOERKUFBnM3BzOUw5ZHpOVjNrZ01aRkVUNEZseFY0RHp4c0NhQmdDazVxX0dncC01OUswQmVWalVCeGpES0traFhRQWo3MHpKc1NlWm1YVjFZdjVtU094QXVJOGJYWjlHVWVHa2ZnQmlWYndobmFKb28xSTh6c251Y050dUhxQlk1eUdRaUtvNVJWMjYzcm9SM2FjOEJlV3N4TXdHV2FtNndlYzEwR1J3MWNFa1BvVkJTdDZHbmdLMFdKRUpLVW5xYTlnTXBUbGExVG05RXpzZ1hlVjhyRy02NFVjektTTFBfVEt6VDZBaXVSQmRqQjg4am81TEFlMG9mdm9uUjJKTFBtbjJ0OGtlZlBNWVlXWmJtbEtLSUMtbHBoci1JSDA2enlGYjNtaC1LUFR1eFBjRHAzTkxwTG9vVjhySF9zbWI2UUxWWktuQl9uRF8?oc=5",
@@ -30,34 +58,6 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rQXFLQXB6QmZLRWhSM2p4cGM3cFdwQnp0ZGlIcmdIS3pDM2doTGZEbi04SmtTRjUxbE9LYTJQYjljTWlfV2lqUlRoYy0tMndhU3pKQ25GVG54TjRWaGUtNV96WGtTeFJITVhJ?oc=5",
       "source": "الجزيرة نت",
       "published_at": "Thu, 03 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "title_ar": "الأسواق اليوم | النفط يرتفع والذهب يترقب وسط توترات المنطقة - العربي الجديد",
-      "title_en": "Markets Today | Oil Rises and Gold Holds Steady Amid Regional Tensions - Al-Araby Al-Jadeed",
-      "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxPWHR6SGpYQW5jRjcwMVNzLU5oc1E2WTllRnBZNzVYNVA1emNHcFZnU09QLUlmN1psNUNiamktYktoNXkxNzAyaXdSRGM3YTJzaHBtdUM3N09yMHBlMVJ1OWRpMDJoOG1ULU9IcDlqSWJYV1pITkJGY29TeVhmYkUzMzJkc1Ntc1ZFYzBJTzBiT0ZNUHdfN0pKZUlUN2liTHB2eU5tbHN2Ukk4eWNYRGFWZ0pyNktVR0VPVXZMeEk2cDJqTFhpdFZacENYdEYxM1V1bmsxTWtkS2p3czY4UWwwVDd1VXpJT1BZMzBuYS1xdTd4a1lyVlJuVXZlM19yeWhpbU5UMjA5TkRjVGVQUU56c25Rd0xQejk4ZjFyY29UMUJRVTlSQ2g4b0pWdGMtajRiaW15RU9oN0tRc05WQWtZRVZXb1YwOHVKUGVIZmZsSzBzVWF2dzN1NzFQdWRpUXdUalk3bkJtQ0xaNHdnRmU0LUxBNkpvQkU5eURQQ3hlZVp2V3hidXdGMF96UHBPN1FYUG01NVBPOC1RSHpkNVJoNVhlZ25HazBTTmt1cGVUQ3hZczh1VFVDQlc4NnNtakxMVEZDSkJNTW5BTHUyZjJjXzIydjFGY3M?oc=5",
-      "source": "العربي الجديد",
-      "published_at": "Fri, 04 Sep 2026 07:00:00 GMT"
-    },
-    {
-      "title_ar": "النفط والذهب يرتفعان والدولار يستقر قرب أعلى مستوى - عرب 48",
-      "title_en": "Oil and gold rise, and the dollar stabilizes near its highest level - Arab48",
-      "link": "https://news.google.com/rss/articles/CBMivwRBVV95cUxQTVVrdDRhUXg2VmpOZ18xd3NTSnl0aV9FcW50c1EyVWR1Sm94bERuN1JDN3JqOWlick95azRVcDZ5TTd2d1JxbFNjQTlYM25GZW5IdDQ2U1FHS1hheUk1ZVN5YzBtMUUzM0FGY2lUTUZUc3dKUHQ3dnJVaDEzbTdJWnBmdm1GeVdWTUFtTmwtYmNqRm5IeldZQnFCX3hTNHZCSGRpdk5TOWNGc2I3ZkhCWXNiajNTaU95eHVBYmdkeHhxbTJSWE5xemhudW83S1JqbzJ0YkhMVUVnRWtwNF9lY2Fmc0pIUEF1Uno5dTdIM1YyV09ialZOVUM1SzlLVG5aejFFYUtwUTBtTmxQUUtBcUQzenZ4YW9HNy10WV9uSkhpOGZycjFxNUJYS2JqZ1ZVUVo0aG5kNVh5YXl3aTBJbHRHbE9ZaE9HUmt0TlJ3MEdkb1ZOdklBMTl1a1JDU0xxNVhYbGctdDI2Wmp1M3R5Zks5bUx4RGtUUXdHOW54QzA1NGg5c3BIa3BHdUFuX2w0NENReDdnVGZncjNya0p3NTdZRndfTVFaQ3Z4SHRhaVU4OFBNU05QYU9PNWE5Z0oyUms5X3FBOWlJSXV6dV96bmxSRE9WMUlaUlRtdzZleXJ6b2pLSVE1cVVGaTRxdC1DcVZVSHpGQ2QwUkRLNkZ3YlZMeEh2STZvbHVLVXQ3dHFHLWR6YUpMWFFHc012T3pTd2xoem5zMXZwVTJTUHZyUnN3bE1xa3VPV3N5S1ZkTdIBxARBVV95cUxNSGwwcUhZdGp4RTJXOTFUVEh2QzRORzhUbmp1R0x0SmZFdWJiYWtsNWtMdms3eHJNTUJmUWxQbllzSE04YUtWSVpMRFlNRVRyeDNCT3djeF8zRVIyS1pFT2dNY3VKcG1GVXdCQmkwWExJU2hoNlo1ZWsyUmhqUTNoRlplM0FWN2poMWZaeUNRbUFFc3FaZm9DdGdjQ1VObGVaTm1vNG1uUEpxOFFTRzYycmI0Q0dSX3VxTURRNG4yTE42SW9Xc0JwVW5FbG9xdTR5QzR0ZFNTTjBCY0dVSTFheW1TSGRfS2VhS2E0dXpiRzhqbTNYQ1REeXA5dkVEZHp5NnJET0FHUXhYOXgzYTJSTG1tRklqaFdQcWVMeHhRVi1IZVRENklZTlJzUjdjMDhMUEtzbUUtSXU1c1ZnVVB1bl9CYTh4cy1NVGZhYWVjUFN1Q2ZyN1hrRkRPR1pQWWw4TTl0MEQ0ZnpfdmNTSHp3V3dCcVhYelJaRUMyQTFXT0thV05IY0U4TDFNMTlZVDV4Y0w3VnlINEtmejlhNGhZLUpZSklUZ0gzd0h6c2ZTaTAzeklwaHVOV0x0ckZ5V2NCc2w1UkRBYVRsY0x6NmV1NXBUNDY0MGgyUkp0dDRuRGdKRkhSWlBxMEdTR2IyQkpaN3czTHc5NlBncThIMUFURUhDWm5HYWx2MktOdGdyVm5fYWdXY0g0T1k3ZkdrSjJRTjVGY2tCVHVvMXgyNzVtb3IxVFF3RTJmR0JnMDJ6cXNZeWdW?oc=5",
-      "source": "عرب 48",
-      "published_at": "Thu, 08 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title_ar": "النفط والذهب: أسبوع من التباين مع تغير توقعات الفائدة - صحيفة الخليج",
-      "title_en": "Oil and Gold: A Week of Divergence as Interest Rate Expectations Shift - Al Khaleej Newspaper",
-      "link": "https://news.google.com/rss/articles/CBMi9ARBVV95cUxOWjYwdmVsZTFMT0JIYURWbnFkTk1KaVpPOFhFSThZOEdUYTYxR3Fla1NpZmFwV0FfaWhMMVFsWEc5MkM4N0hwemR6cnJ2cGZ4YW90RHhxWUFiaWMwSkhnWGROemtCVWZKNklnc011R2FfeEZQOThPeTRlSXNjQUpKUzNTZ0g3azdlLVQ0V2JVR2ZOcW9TQzcwVVpZWm1aUTBsT0R5T0ZVNXd6UXB5QkJ2NDNmTW9qMnNqVjNSWTlCNlB1RmdWWlE5c0NpV1lzaGxPSV9Lc08wdk1xQW0tWlR0ekNpZE1DZlR5WEFmQ0NVbVdmZzF2MG9UYzVhV2RCN01oOHdFS2FTU0RHdDF5U3dyQ3k4X0lwTVVlUWFUZUZ2VFpJbnlVVVp3dUxoWVFlTC1vNkwzSmRfQlF6XzlrNDNHUHY2ZDVfS2JPRk5lX21DZElDWno1V05ESkVXZlNtX3VvLTA4RUZRWVpWT2hHWmdxMXA3VWtSOE1tbHFpSnpVWDZOUWxWdkkyQ2RpaXFlYkUzZ2VuUFVPbkZBMEt4bzFvY1d3aVJGQU5RdWVvSmZPeUwtODVFVkcxVnRMTGF5S0o0S3hDS1hpTmpIRzJheUMwSmhiQXdIanlnTzhxeGoyc3hEM3hQLWcxcm0yME53dExXY1lHdEZvSWF3V3RGaHltbkJRMlpHUkJnQUZMS05qampUeUJ2TEpndzVtM3JOX2VxazNGbW5GaE05OHZFWWkzSlVNWEMzX0dvMmMwWlNOZk45bk5hZU05QnN2Qm5TVzN1R1FkMWRKOEVBdjJrX3pxbnlGdWtpM0c0VkFUNnlVTGVVWjMw?oc=5",
-      "source": "صحيفة الخليج",
-      "published_at": "Sat, 29 Aug 2026 07:00:00 GMT"
-    },
-    {
-      "title_ar": "النفط فوق 100 دولار يضغط على الأسواق.. الأسهم تتراجع والذهب يصعد - الجزيرة نت",
-      "title_en": "Oil prices above $100 put pressure on markets... Stocks fall and gold rises - Al Jazeera Net",
-      "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxObFp1UFFlM2ZSZ29lejcxYUFjdTh5bkJrc2JDRXlDYzVBWVVjLWR0ald2ZmFNcUxOeGQyOFlWb1g5WjBMdTAwRHUzYnRiekNRRDdnRWRwYzMwWVU3R1hyNVZPWnJ6TjJwanc4M0tfNDVMSDBBTmJES2tHdF9mVWcxMUYzY09wSDBzWXRZYklnZXlzMmtUYUZMZklOUjZkTTlyb0taMmpJQ0lhb1lJcHNUNjIwUzI4YURQSERuWWc2QjFveEp0aUJqd1dodUxHY0RnNHd5R25mVnplNGxRczlpTXNrdEc5VkNXcEw0bTNFcXA4SGpDX0gzQmFoNm5idFV6N214dl8zMDV6aDlmRUVVSU5ST1RUWXRIS2RvNTgzM0c3TlRKNEw1eEJOVExmUDhOSWp1b2k0WmFfZ2hFUnc?oc=5",
-      "source": "الجزيرة نت",
-      "published_at": "Thu, 10 Sep 2026 07:00:00 GMT"
     }
   ]
 }
