@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T10:28:38.763755+00:00",
+  "updated_at": "2026-12-05T18:52:57.831006+00:00",
   "source": "Google News RSS",
   "translation": "MyMemory (automated, when available)",
   "items": [
@@ -25,13 +25,6 @@
       "published_at": "Tue, 01 Dec 2026 05:47:00 GMT"
     },
     {
-      "title_ar": "الأسواق اليوم| النفط يرتفع والذهب ينخفض إثر هجمات هرمز والدولار يصعد - العربي الجديد",
-      "title_en": "Today's Markets | Oil Rises, Gold Falls After Hormuz Attacks, and the Dollar Rises - Al-Araby Al-Jadeed",
-      "link": "https://news.google.com/rss/articles/CBMimgRBVV95cUxOcVUtbFc5dmdYSmNoc3plTXcyWndPbzl4T2FQTlQ0QUo0M0VERUVQWnJPTlcwVk0yaTdhdG50X3JBNEdaNEZIRnhXZzZncm9jd0wyRVZsTUZsRW02Y3VTa0dfUVRIYmhuajJ2QkMyVXB4MmpIMUFtT09oRklROE1rdmRaQkRsemVEOXdjcjN0d01IUGFUVUtiZEk3VmxQS25XekdvdnZPcGxNekNUZ3RES2VYVW5mc3JqUmNrNVVJNXBLZnk3R1dlalpTV2Z3MjZnbDByUTI5c2VuMXVkMkRKVnRZZnJSR0U1OGR6T0t6OWNPVENnT0tqREUzTi1OQllIUFdXU0RwYkRvcUtOTVZ4MEZGUGJoQVc4Mzcycl83cy1PNE84djVJX1hFYktKV2ZVM2VQMHV2MDFnZkUyTzd6bUxuc2k3T09GNl96Tl9wcHJZTWxIUnkxZGtEMFppLTAwd1pSTnVTbk96dUlRUElSc01ibGt0cjZ2SkFUYkdJeGwtNE1QeFhidC0wVkxXSHFQWEl2MjROSkNmZGpjckZ3SlFfQzZreG0xYjByd21sSDRKOVJaZFNnX3lOUzZpVnF5Q3E4WXpBeWpBWUtEekV0dHJJZXNZUFN2TlRLbC1tN2lUblo2T0pnMzJ2SktENVBtWHZFSEUyazBpN2xMUnBmOUtwaDh3bXB3YmJrNHJCVHZrbnJWWkhiQ1lB?oc=5",
-      "source": "العربي الجديد",
-      "published_at": "Wed, 02 Dec 2026 07:29:13 GMT"
-    },
-    {
       "title_ar": "تراجع أسعار الذهب والنفط عالمياً وسط هيمنة الدولار ووفرة الإمدادات الأمريكية - جريدة القدس",
       "title_en": "Global gold and oil prices decline amid dollar dominance and abundant U.S. supplies - Al-Quds Newspaper",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nZy1qbWRKSWk4eDRSdWt0eFlMZDRxMkhPNFRUTmlQM25nSnNPb0QtTkxtU0taV1Z0eG5CdXQxRDZvbzZIaTY3U21xZzVjUlFPQXV1NGtFc3gzMjBUWklwaHJyYmVCWml6cGtMTkpGN19aQ2NLWU1R?oc=5",
@@ -54,10 +47,17 @@
     },
     {
       "title_ar": "النفط يعيد تسعير الأسواق.. الذهب يتراجع والدولار يترقب التضخم - الجزيرة نت",
-      "title_en": "",
+      "title_en": "Oil is repricing markets... Gold is declining and the dollar is watching inflation - Al Jazeera Net",
       "link": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxQQUdrMEVCUm1sUXVWZXVydmZjMnptUTZxU2p5bXpxUUJ6bjRxOENSdFVrQlh4bEpUSGs4WVZPTFNPcDdLWnE1dDlFU2poeVJQMWFraGY1MzFOUVlfbTQ0eVFOY0RpU2JsU1JHaGRPN29DQjdFa09uUG9MeHN5N3VNV0tkb0NZYjl4aEJxRWlTZUZmcl91SlBFTXkxekZPeHdUTzBILUpOUEdxVm5xXzdhRlVmM3p2LUdSbFdhY0N1cjRkdVpPUmxoLUs4dkpjNThmdGxjQ2RHUXpvaURGYU1WR3ZpaVlTaVd0SmtZT1RaUGJYQkxKbi1wSElDWDBoWVJCTWdBX2E1M3JJRk5yNmdvNUp0WmUyNC1Bd2ZxUGtIUmk5Nk9WT3NyYms3ZEVQSlVBQV90czFJLTFDUmdEVk5Sejdrcy1XcGg4Vm9TMDFVUXo0LThyb1dCWENGcUNGTnRJ?oc=5",
       "source": "الجزيرة نت",
       "published_at": "Thu, 16 Jul 2026 07:00:00 GMT"
+    },
+    {
+      "title_ar": "الأسواق اليوم| النفط يرتفع والذهب ينخفض إثر هجمات هرمز والدولار يصعد - العربي الجديد",
+      "title_en": "Today's Markets | Oil Rises, Gold Falls After Hormuz Attacks, and the Dollar Rises - Al-Araby Al-Jadeed",
+      "link": "https://news.google.com/rss/articles/CBMinwRBVV95cUxPQ0c2S3FyX0tsanlWeFdRSU90aThNaERGY2JCcUgyOHBQNl9Iem4zeGk1bG5jTXlkT2Zkdk1mRXlGYWpMMVhvbWZiNFR5OVhMMG5FNnRxTHJuNnNTY21xUGN1TnJWcGFjdG1ZUk5HVXNzMVZYdTRvUllOWDl3TjY4bU1QSzQ0T2pPTHZ1dE9xMFpnUm90Q040RUV0SDdxYzRMbmRxMUQ3NFRVb3NQX1ZRdk05Mkprc0dHY1BobVlvY3Uxdm8xdkFGajFzajZnUG9rdkUxY3hFWUZYUW9TeXBJVzRONHhGVnNmcm9HMC1TRThkMjVQTG1TWkpNUEZkWVBNamY4d2VlX3VfZ2NZc3N6dmhyY3pVOU9iQ3RqWkdmZnF5bl9OckM4OFd4Vzh4X2tybjFlb0tpT3BoZi1FeDdaQlBfdFc4QmpLc0hTWkNxbkVTbDVSbTI5YUVYVGlEb1Bkc2dBT0J0aWliMnp4OV9iU3pfM2ZnUV9oZmM1Zzd6cDA2NFJPTlE4VTgtNzNTdS1KNG1wSWxhaUZiYWg2LXp6aEhQS3RJZDk5OF9EZ2NkNDFHMnBEV28xcXpybnpodzB1U1lGNjk5TlJJUVhKQTdOWnBxSmItWndLTWF1RWFnQkFKdVlvV2VoNkV1TzEtU2hsa0hleXVXMkNsVzJ6RGlpXzZtUkhkdUVCcVB4MmlHTFY1a2theTl1VGIyTTdWS2vSAaQEQVVfeXFMT2o4TW8wZ19GQ1JxbUdPNy1YUloxbUFBNjlleDVRZXE5aU1sVGZfWVdNS2ZjWDMxeGlFVzI1c1ZfVU5LQmRhYnNXR0pPUHl1LThtUnJKUE9qN3JWUEEzVWJ6dWliWmlrZm4yN1NJMzN6RW5JcnZIUk1Qd3g2U2lFcWV3WndTem8xV3l5SGU4d1ZhbFFsbXdPWXdUczFTZU83dXJURzdTWEpCQWJkNHk2cnltVUtFV2RfVElfLXRSQVlwTmw1NndpcVNReC03UWxiVHB2ZXl5ejVCM1A4RXV0MWZRbDhUREh2TVB2WlVDalNkS2ZNRE1TWEFIWVpqSmtObU05V0FwYUpxa3NEWW9iUHFqajh6dWZsLW9Nb3JKMmViMmcyNWduSXVjYXNGNWRPOW82NXJmeWhXd2tyZ2tCX0JDUFN0UDBPbFNNMS1nMDgxSUE0d29JLU1BS3VBRU9xOEVLMFFqWW51RTR1QWpmSkxZbUhGTTJDVGtUZVlvN2E4RlFQM2FUR0xhdmlBZlVRUlYzU2tvc09OQktFZFdjajV6SjFOUjIyZEFTTkZJMnBpODhhWmhsS09DTTltZjFxajQwUGJGckt1aHhOa2FiaHlZYXBaUWsxV1VtaUlmNnVWQTE2Z1d4M3J4Sk53YzdpZFVPZ2tELUxqZklJMzFVVWt4V0lZb0k4Z2NHbzNaNU4zZUVtUFFBT3lWZHcyYnBkZ2hJal8?oc=5",
+      "source": "العربي الجديد",
+      "published_at": "Wed, 02 Dec 2026 07:29:13 GMT"
     }
   ]
 }
