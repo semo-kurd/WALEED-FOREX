@@ -127,4 +127,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://www.validvx.com/en/brokers/versus-trade/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.validvx.com/ar/brokers/versus-trade/" />
   </url>
+  <url>
+    <loc>https://www.validvx.com/ar/brokers/deriv/</loc>
+    <lastmod>2026-11-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.validvx.com/ar/brokers/deriv/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.validvx.com/en/brokers/deriv/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.validvx.com/ar/brokers/deriv/" />
+  </url>
+  <url>
+    <loc>https://www.validvx.com/en/brokers/deriv/</loc>
+    <lastmod>2026-11-10</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://www.validvx.com/ar/brokers/deriv/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.validvx.com/en/brokers/deriv/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.validvx.com/ar/brokers/deriv/" />
+  </url>
 </urlset>
