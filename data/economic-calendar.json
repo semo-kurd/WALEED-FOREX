@@ -1,14 +1,527 @@
 {
-  "updated_at": "2026-12-06T20:21:59.200360+00:00",
+  "updated_at": "2026-12-07T02:02:11.659943+00:00",
   "source": "Investing.com (السعودية)",
   "events": [
     {
-      "title": "إحتياطي اليابان من النقد الأجنبي (دولار أمريكي) (نوفمبر)",
-      "country": "JPY",
-      "date": "2026-12-06T00:00:00+03:00",
+      "title": "إعلانات التوظيف من ANZ (شهريا)",
+      "country": "AUD",
+      "date": "2026-12-07T00:00:00+03:00",
       "impact": "Low",
       "forecast": "",
-      "previous": "1,179.1B",
+      "previous": "2.2%",
+      "actual": "-3.2%"
+    },
+    {
+      "title": "مؤشر مديري المشتريات المركب من S&P Global (نوفمبر)",
+      "country": "AED",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "54.8",
+      "actual": ""
+    },
+    {
+      "title": "المؤشر المتزامن للإقتصاد الياباني (شهريا) (أكتوبر)",
+      "country": "JPY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "0.7%",
+      "actual": ""
+    },
+    {
+      "title": "مؤشر المؤشرات القيادية (شهريا) (أكتوبر)",
+      "country": "JPY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-1.5%",
+      "actual": ""
+    },
+    {
+      "title": "مؤشر المؤشرات القيادية (أكتوبر)",
+      "country": "JPY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "117.0",
+      "previous": "116.5",
+      "actual": ""
+    },
+    {
+      "title": "مبيعات التجزئة (سنويا) (أكتوبر)",
+      "country": "SGD",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "1.7%",
+      "actual": ""
+    },
+    {
+      "title": "مبيعات التجزئة (شهريا) (أكتوبر)",
+      "country": "SGD",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-1.0%",
+      "actual": ""
+    },
+    {
+      "title": "مؤشر هاليفاكس لأسعار المنازل (شهريا) (نوفمبر)",
+      "country": "GBP",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "0.2%",
+      "previous": "-0.6%",
+      "actual": ""
+    },
+    {
+      "title": "مؤشر هاليفاكس لأسعار المنازل (سنويا) (نوفمبر)",
+      "country": "GBP",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "-1.2%",
+      "actual": ""
+    },
+    {
+      "title": "طلبيات المصانع الألمانية (شهريا) (أكتوبر)",
+      "country": "EUR",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "0.9%",
+      "previous": "4.4%",
+      "actual": ""
+    },
+    {
+      "title": "إجمالي الأصول الاحتياطية الفرنسية (نوفمبر)",
+      "country": "EUR",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "360,171.0M",
+      "actual": ""
+    },
+    {
+      "title": "إحتياطي اليابان من النقد الأجنبي (دولار أمريكي) (نوفمبر)",
+      "country": "CHF",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "758,504.0B",
+      "actual": ""
+    },
+    {
+      "title": "معدل البطالة (غير المعدلة موسمياً) (نوفمبر)",
+      "country": "CHF",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "3.0%",
+      "actual": ""
+    },
+    {
+      "title": "معدل البطالة (المعدلة موسمياً) (نوفمبر)",
+      "country": "CHF",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "3.1%",
+      "previous": "3.1%",
+      "actual": ""
+    },
+    {
+      "title": "إحتياطي الصين من النقد الأجنبي (دولار أمريكي) (نوفمبر)",
+      "country": "CNY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "High",
+      "forecast": "3.390T",
+      "previous": "3.405T",
+      "actual": ""
+    },
+    {
+      "title": "إحتياطي سنغافورة من النقد الأجنبي (دولار أمريكي) (شهريا) (نوفمبر)",
+      "country": "SGD",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "431.5B",
+      "actual": ""
+    },
+    {
+      "title": "حديث بايلي محافظ بنك إنجلترا",
+      "country": "GBP",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "",
+      "actual": ""
+    },
+    {
+      "title": "مؤشر Sentix لثقة المستثمر (ديسمبر)",
+      "country": "EUR",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "1.9",
+      "previous": "2.4",
+      "actual": ""
+    },
+    {
+      "title": "مزاد سندات Bubill الألمانية لمدة 12 شهر",
+      "country": "EUR",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "2.868%",
+      "actual": ""
+    },
+    {
+      "title": "مزاد سندات Bubill الألمانية لمدة 6 أشهر",
+      "country": "EUR",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "2.717%",
+      "actual": ""
+    },
+    {
+      "title": "معدل الفائدة على الرهن العقاري (جنيه إسترليني) (نوفمبر)",
+      "country": "GBP",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "6.58%",
+      "actual": ""
+    },
+    {
+      "title": "الناتج الإجمالي المحلي (سنويا) (الربع 3)",
+      "country": "EUR",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "High",
+      "forecast": "1.3%",
+      "previous": "0.5%",
+      "actual": ""
+    },
+    {
+      "title": "الناتج الإجمالي المحلي (ربع سنويا) (الربع 3)",
+      "country": "EUR",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "0.4%",
+      "previous": "0.4%",
+      "actual": ""
+    },
+    {
+      "title": "العمالة بشكل عام (الربع 3)",
+      "country": "EUR",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "176,547.1K",
+      "previous": "176,547.1K",
+      "actual": ""
+    },
+    {
+      "title": "معدل التغير في التوظيف (سنويا) (الربع 3)",
+      "country": "EUR",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "0.5%",
+      "previous": "0.4%",
+      "actual": ""
+    },
+    {
+      "title": "معدل التغير في التوظيف (ربع سنويا) (الربع 3)",
+      "country": "EUR",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "0.1%",
+      "previous": "0.0%",
+      "actual": ""
+    },
+    {
+      "title": "حديث بريدين، عضوة بنك إنجلترا",
+      "country": "GBP",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "actual": ""
+    },
+    {
+      "title": "مؤشر المؤشرات القيادية (شهريا) (نوفمبر)",
+      "country": "CAD",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "0.02%",
+      "actual": ""
+    },
+    {
+      "title": "إحتياطي مصر من النقد الأجنبي (دولار أميركي) (نوفمبر)",
+      "country": "EGP",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "57.50B",
+      "actual": ""
+    },
+    {
+      "title": "عضو لجنة السياسة النقدية (رامسدين) يتحدث",
+      "country": "GBP",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "",
+      "actual": ""
+    },
+    {
+      "title": "مزاد سندات فرنسا BTF لمدة 12 أشهر",
+      "country": "EUR",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "3.298%",
+      "actual": ""
+    },
+    {
+      "title": "مزاد سندات فرنسا BTF لمدة 3 أشهر",
+      "country": "EUR",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "2.909%",
+      "actual": ""
+    },
+    {
+      "title": "مزاد سندات فرنسا BTF لمدة 6 أشهر",
+      "country": "EUR",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "3.108%",
+      "actual": ""
+    },
+    {
+      "title": "ميزانية الخزينة النقدية (نوفمبر)",
+      "country": "TRY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-329.940B",
+      "actual": ""
+    },
+    {
+      "title": "مؤشر إتجاهات التوظيف CB (نوفمبر)",
+      "country": "USD",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "108.36",
+      "actual": ""
+    },
+    {
+      "title": "العرض النقدي M2 (سنويا) (نوفمبر)",
+      "country": "EGP",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "17.20%",
+      "actual": ""
+    },
+    {
+      "title": "العرض النقدي M2 (سنويا) (أكتوبر)",
+      "country": "KWD",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "1.60%",
+      "actual": ""
+    },
+    {
+      "title": "القروض المصرفية (سنويا) (أكتوبر)",
+      "country": "KWD",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "6.21%",
+      "actual": ""
+    },
+    {
+      "title": "خطاب باخ نائب رئيس بوبا",
+      "country": "EUR",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "",
+      "actual": ""
+    },
+    {
+      "title": "توقعات التضخم للمستهلك (نوفمبر)",
+      "country": "USD",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "3.9%",
+      "actual": ""
+    },
+    {
+      "title": "مزاد سندات Bill لمدة 3 أشهر",
+      "country": "USD",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "4.299%",
+      "previous": "4.220%",
+      "actual": ""
+    },
+    {
+      "title": "مزاد سندات Bill لمدة 6 أشهر",
+      "country": "USD",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "4.370%",
+      "actual": ""
+    },
+    {
+      "title": "مزاد السندات الأمريكية لمدة 3 سنوات",
+      "country": "USD",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "4.627%",
+      "actual": ""
+    },
+    {
+      "title": "إئتمان المستهلك (أكتوبر)",
+      "country": "USD",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "14.20B",
+      "previous": "27.84B",
+      "actual": ""
+    },
+    {
+      "title": "المبيعات الصناعية (ربع سنويا) (الربع 3)",
+      "country": "NZD",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "0.8%",
+      "actual": ""
+    },
+    {
+      "title": "إنفاق الأُسَر (شهريا) (أكتوبر)",
+      "country": "JPY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "0.5%",
+      "previous": "-2.8%",
+      "actual": ""
+    },
+    {
+      "title": "إنفاق الأُسَر (سنويا) (أكتوبر)",
+      "country": "JPY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "-2.3%",
+      "previous": "-6.8%",
+      "actual": ""
+    },
+    {
+      "title": "دفعات ساعات العمل الاضافية (سنويا) (أكتوبر)",
+      "country": "JPY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "5.00%",
+      "actual": ""
+    },
+    {
+      "title": "الدخل الإجمالي لأجور الموظفين (أكتوبر)",
+      "country": "JPY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "3.8%",
+      "previous": "4.4%",
+      "actual": ""
+    },
+    {
+      "title": "الناتج الإجمالي المحلي (ربع سنويا) (الربع 3)",
+      "country": "JPY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "High",
+      "forecast": "0.0%",
+      "previous": "0.0%",
+      "actual": ""
+    },
+    {
+      "title": "الحساب الجاري (المعدل موسمياً) (أكتوبر)",
+      "country": "JPY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "2.31T",
+      "previous": "18.18T",
+      "actual": ""
+    },
+    {
+      "title": "مؤشر أسعار الناتج الإجمالي المحلي (سنويا) (الربع 3)",
+      "country": "JPY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "2.4%",
+      "previous": "2.4%",
+      "actual": ""
+    },
+    {
+      "title": "الحساب الجاري (غير المعدل موسمياً) (أكتوبر)",
+      "country": "JPY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "2.769T",
+      "previous": "2.372T",
+      "actual": ""
+    },
+    {
+      "title": "الناتج الإجمالي المحلي السنوي (ربع سنويا) (الربع 3)",
+      "country": "JPY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "-0.1%",
+      "previous": "-0.1%",
+      "actual": ""
+    },
+    {
+      "title": "الإنفاق الرأسمالي في الناتج الإجمالي المحلي (ربع سنويا) (الربع 3)",
+      "country": "JPY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "1.6%",
+      "previous": "1.6%",
+      "actual": ""
+    },
+    {
+      "title": "الإستهلاك الخاص في الناتج الإجمالي المحلي (ربع سنويا) (الربع 3)",
+      "country": "JPY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "-0.3%",
+      "previous": "-0.3%",
+      "actual": ""
+    },
+    {
+      "title": "الطلب الخارجي في الناتج الإجمالي المحلي (ربع سنويا) (الربع 3)",
+      "country": "JPY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "-0.6%",
+      "previous": "-0.6%",
+      "actual": ""
+    },
+    {
+      "title": "القروض المصرفية (سنويا) (نوفمبر)",
+      "country": "JPY",
+      "date": "2026-12-07T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "5.2%",
+      "previous": "5.2%",
       "actual": ""
     }
   ]
