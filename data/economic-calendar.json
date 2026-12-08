@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:48:31.285733+00:00",
+  "updated_at": "2026-12-08T23:28:30.112372+00:00",
   "source": "Investing.com (السعودية)",
   "events": [
     {
@@ -246,13 +246,31 @@
       "actual": "95.2"
     },
     {
+      "title": "العرض النقدي M2 (سنويا) (أكتوبر)",
+      "country": "EGP",
+      "date": "2026-12-08T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "17.20%",
+      "actual": "19.34%"
+    },
+    {
       "title": "التغير الأسبوعي في معدل التوظيف من ADP",
       "country": "USD",
       "date": "2026-12-08T00:00:00+03:00",
       "impact": "Medium",
       "forecast": "",
       "previous": "21.00K",
-      "actual": ""
+      "actual": "16.50K"
+    },
+    {
+      "title": "التغير الأسبوعي في معدل التوظيف من ADP",
+      "country": "USD",
+      "date": "2026-12-08T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "16.50K",
+      "actual": "9.00K"
     },
     {
       "title": "الميزان التجاري (أكتوبر)",
@@ -260,8 +278,8 @@
       "date": "2026-12-08T00:00:00+03:00",
       "impact": "Medium",
       "forecast": "-119.30B",
-      "previous": "-105.00B",
-      "actual": ""
+      "previous": "-104.50B",
+      "actual": "-120.30B"
     },
     {
       "title": "الإنتاج غير الزراعي (ربع سنويا) (الربع 3)",
@@ -270,7 +288,7 @@
       "impact": "Medium",
       "forecast": "3.6%",
       "previous": "1.4%",
-      "actual": ""
+      "actual": "4.9%"
     },
     {
       "title": "تكاليف وحدة العمل (ربع سنويا) (الربع 3)",
@@ -279,7 +297,7 @@
       "impact": "Medium",
       "forecast": "-0.7%",
       "previous": "1.2%",
-      "actual": ""
+      "actual": "-2.0%"
     },
     {
       "title": "الصادرات (أكتوبر)",
@@ -288,7 +306,7 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "321.50B",
-      "actual": ""
+      "actual": "331.40B"
     },
     {
       "title": "الواردات (أكتوبر)",
@@ -297,7 +315,7 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "426.60B",
-      "actual": ""
+      "actual": "451.60B"
     },
     {
       "title": "الميزان التجاري (أكتوبر)",
@@ -305,8 +323,8 @@
       "date": "2026-12-08T00:00:00+03:00",
       "impact": "Medium",
       "forecast": "4.90B",
-      "previous": "5.35B",
-      "actual": ""
+      "previous": "5.72B",
+      "actual": "4.55B"
     },
     {
       "title": "الواردات (أكتوبر)",
@@ -314,8 +332,8 @@
       "date": "2026-12-08T00:00:00+03:00",
       "impact": "Low",
       "forecast": "",
-      "previous": "73.20B",
-      "actual": ""
+      "previous": "72.96B",
+      "actual": "72.85B"
     },
     {
       "title": "الصادرات (أكتوبر)",
@@ -323,8 +341,8 @@
       "date": "2026-12-08T00:00:00+03:00",
       "impact": "Low",
       "forecast": "",
-      "previous": "78.55B",
-      "actual": ""
+      "previous": "78.68B",
+      "actual": "77.39B"
     },
     {
       "title": "مؤشر الريد بوك (السجل الأحمر) (سنويا)",
@@ -333,52 +351,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "13.0%",
-      "actual": ""
-    },
-    {
-      "title": "العرض النقدي M2 (سنويا) (أكتوبر)",
-      "country": "KWD",
-      "date": "2026-12-08T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "1.60%",
-      "actual": ""
-    },
-    {
-      "title": "القروض المصرفية (سنويا) (أكتوبر)",
-      "country": "KWD",
-      "date": "2026-12-08T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "6.21%",
-      "actual": ""
-    },
-    {
-      "title": "العرض النقدي M2 (أكتوبر)",
-      "country": "BHD",
-      "date": "2026-12-08T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "8.20%",
-      "actual": ""
-    },
-    {
-      "title": "إئتمان القطاع الخاص (سنويا) (أكتوبر)",
-      "country": "BHD",
-      "date": "2026-12-08T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "7.00%",
-      "actual": ""
-    },
-    {
-      "title": "العرض النقدي M2 (سنويا) (نوفمبر)",
-      "country": "EGP",
-      "date": "2026-12-08T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "17.20%",
-      "actual": ""
+      "actual": "9.6%"
     },
     {
       "title": "الناتج المحلي الإجمالي للبنك الاحتياطي الفيدرالي في أتلانتا (الربع 4)",
@@ -387,7 +360,7 @@
       "impact": "Medium",
       "forecast": "3.1%",
       "previous": "3.1%",
-      "actual": ""
+      "actual": "1.6%"
     },
     {
       "title": "تقرير توقعات الطاقة في الأجل القصير الصادر عن إدارة معلومات الطاقة الأمريكية",
@@ -405,7 +378,7 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "5.020%",
-      "actual": ""
+      "actual": "4.977%"
     },
     {
       "title": "سهم خام النفط الأسبوعي لمعهد البترول الأمريكي",
@@ -414,7 +387,7 @@
       "impact": "Medium",
       "forecast": "1.500M",
       "previous": "-1.191M",
-      "actual": ""
+      "actual": "2.231M"
     },
     {
       "title": "مؤشر تانكان من رويترز (ديسمبر)",
@@ -423,7 +396,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "27",
-      "actual": ""
+      "actual": "23"
     },
     {
       "title": "العرض النقدي M3 (نوفمبر)",
