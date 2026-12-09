@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T07:53:51.440227+00:00",
+  "updated_at": "2026-12-09T23:22:14.774202+00:00",
   "source": "Investing.com (السعودية)",
   "events": [
     {
@@ -120,15 +120,6 @@
       "actual": ""
     },
     {
-      "title": "مزاد سندات إسبانيا Letras لمدة 3 أشهر",
-      "country": "EUR",
-      "date": "2026-12-09T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "2.652%",
-      "actual": ""
-    },
-    {
       "title": "حديث بريدين، عضوة بنك إنجلترا",
       "country": "GBP",
       "date": "2026-12-09T00:00:00+03:00",
@@ -138,13 +129,13 @@
       "actual": ""
     },
     {
-      "title": "إحتياطي مصر من النقد الأجنبي (دولار أميركي)",
-      "country": "EGP",
+      "title": "مزاد سندات إسبانيا Letras لمدة 3 أشهر",
+      "country": "EUR",
       "date": "2026-12-09T00:00:00+03:00",
       "impact": "Low",
       "forecast": "",
-      "previous": "57.57B",
-      "actual": ""
+      "previous": "2.652%",
+      "actual": "2.723%"
     },
     {
       "title": "طلبات القروض العقارية الصادر عن جمعية المصرفيين للرهن العقاري (أسبوعيا)",
@@ -153,7 +144,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "-3.6%",
-      "actual": ""
+      "actual": "-0.8%"
     },
     {
       "title": "مؤشر سوق القروض العقارية",
@@ -162,7 +153,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "204.4",
-      "actual": ""
+      "actual": "202.8"
     },
     {
       "title": "مؤشر المشتريات الصادر عن جمعية المصرفيين للرهن العقاري",
@@ -171,7 +162,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "155.0",
-      "actual": ""
+      "actual": "149.0"
     },
     {
       "title": "مؤشر إعادة تمويل القروض العقارية",
@@ -180,7 +171,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "468.5",
-      "actual": ""
+      "actual": "505.4"
     },
     {
       "title": "معدل القروض العقارية لمدة 30 عامًا الصادر عن جمعية المصرفيين للرهن العقاري",
@@ -189,7 +180,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "7.28%",
-      "actual": ""
+      "actual": "7.35%"
     },
     {
       "title": "خطاب لاين عضو البنك المركزي الأوروبي",
@@ -207,7 +198,7 @@
       "impact": "High",
       "forecast": "2.75%",
       "previous": "2.50%",
-      "actual": ""
+      "actual": "2.75%"
     },
     {
       "title": "بيان قرار سعر الفائدة لبنك كندا",
@@ -224,26 +215,26 @@
       "date": "2026-12-09T00:00:00+03:00",
       "impact": "High",
       "forecast": "3.65M",
-      "previous": "3.75M",
-      "actual": ""
+      "previous": "3.72M",
+      "actual": "3.49M"
     },
     {
       "title": "مبيعات المنازل القائمة (شهريا) (نوفمبر)",
       "country": "USD",
       "date": "2026-12-09T00:00:00+03:00",
       "impact": "Medium",
-      "forecast": "",
-      "previous": "-5.5%",
-      "actual": ""
+      "forecast": "-2.7%",
+      "previous": "-6.3%",
+      "actual": "-6.2%"
     },
     {
       "title": "مبيعات تجارة الجملة (شهريا) (أكتوبر)",
       "country": "USD",
       "date": "2026-12-09T00:00:00+03:00",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "0.8%",
       "previous": "2.8%",
-      "actual": ""
+      "actual": "1.1%"
     },
     {
       "title": "مخزونات البيع بالجملة (شهريا) (أكتوبر)",
@@ -252,7 +243,7 @@
       "impact": "Low",
       "forecast": "0.9%",
       "previous": "0.7%",
-      "actual": ""
+      "actual": "1.0%"
     },
     {
       "title": "مخزون النفط الأمريكي الخام",
@@ -261,7 +252,7 @@
       "impact": "High",
       "forecast": "1.500M",
       "previous": "3.288M",
-      "actual": ""
+      "actual": "2.360M"
     },
     {
       "title": "مخزون كوشينغ من النفط الخام",
@@ -270,7 +261,7 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "-0.590M",
-      "actual": ""
+      "actual": "-0.530M"
     },
     {
       "title": "بيان نشاط مصافي النفط الخام من إدارة معلومات الطاقة الأمريكية (أسبوعيا)",
@@ -279,7 +270,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "0.059M",
-      "actual": ""
+      "actual": "0.037M"
     },
     {
       "title": "البيان الأسبوعي لمعدلات تشغيل المصافي الصادر عن إدارة معلومات الطاقة الأمريكية (أسبوعيا)",
@@ -288,7 +279,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "0.3%",
-      "actual": ""
+      "actual": "-0.1%"
     },
     {
       "title": "مخزون وقود التدفئة",
@@ -297,16 +288,16 @@
       "impact": "Low",
       "forecast": "",
       "previous": "0.212M",
-      "actual": ""
+      "actual": "-0.938M"
     },
     {
       "title": "مخزون البنزين",
       "country": "USD",
       "date": "2026-12-09T00:00:00+03:00",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "1.700M",
       "previous": "1.138M",
-      "actual": ""
+      "actual": "4.420M"
     },
     {
       "title": "إنتاج الوقود المقطر",
@@ -315,7 +306,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "0.308M",
-      "actual": ""
+      "actual": "-0.059M"
     },
     {
       "title": "واردات النفط الخام",
@@ -324,16 +315,16 @@
       "impact": "Low",
       "forecast": "",
       "previous": "-0.999M",
-      "actual": ""
+      "actual": "0.920M"
     },
     {
       "title": "مؤشر معهد البترول الأميركي الأسبوعي لمخزون النفط المقطّر",
       "country": "USD",
       "date": "2026-12-09T00:00:00+03:00",
       "impact": "Low",
-      "forecast": "",
+      "forecast": "1.900M",
       "previous": "1.193M",
-      "actual": ""
+      "actual": "5.890M"
     },
     {
       "title": "إنتاج البنزين",
@@ -342,7 +333,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "-0.034M",
-      "actual": ""
+      "actual": "-0.286M"
     },
     {
       "title": "مؤتمر BOC الصحفي",
@@ -354,13 +345,22 @@
       "actual": ""
     },
     {
+      "title": "الناتج المحلي الإجمالي للبنك الاحتياطي الفيدرالي في أتلانتا (الربع 4)",
+      "country": "USD",
+      "date": "2026-12-09T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "1.6%",
+      "previous": "1.6%",
+      "actual": "1.5%"
+    },
+    {
       "title": "طومسون رويترز IPSOS PCSI (ديسمبر)",
       "country": "USD",
       "date": "2026-12-09T00:00:00+03:00",
       "impact": "Low",
       "forecast": "",
       "previous": "49.20",
-      "actual": ""
+      "actual": "47.89"
     },
     {
       "title": "طومسون رويترز IPSOS PCSI (ديسمبر)",
@@ -369,16 +369,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "47.22",
-      "actual": ""
-    },
-    {
-      "title": "الناتج المحلي الإجمالي للبنك الاحتياطي الفيدرالي في أتلانتا (الربع 4)",
-      "country": "USD",
-      "date": "2026-12-09T00:00:00+03:00",
-      "impact": "Medium",
-      "forecast": "1.6%",
-      "previous": "1.6%",
-      "actual": ""
+      "actual": "48.40"
     },
     {
       "title": "خطاب مودرير من البنك الاتحادي الألماني",
@@ -414,7 +405,7 @@
       "impact": "High",
       "forecast": "4.25%",
       "previous": "4.00%",
-      "actual": ""
+      "actual": "4.25%"
     },
     {
       "title": "تقرير لجنة السوق المفتوح الفدرالي",
@@ -441,7 +432,7 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "4.1%",
-      "actual": ""
+      "actual": "4.6%"
     },
     {
       "title": "توقعات سعر الفائدة - السنة الثالثة (الربع 2)",
@@ -450,7 +441,7 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "3.6%",
-      "actual": ""
+      "actual": "3.6%"
     },
     {
       "title": "توقعات سعر الفائدة - السنة الثانية (الربع 4)",
@@ -459,25 +450,25 @@
       "impact": "Medium",
       "forecast": "",
       "previous": "3.9%",
-      "actual": ""
+      "actual": "4.1%"
     },
     {
       "title": "توقعات سعر الفائدة - المدى الأبعد (الربع 4)",
       "country": "USD",
       "date": "2026-12-09T00:00:00+03:00",
       "impact": "Medium",
-      "forecast": "",
+      "forecast": "3.4%",
       "previous": "3.2%",
-      "actual": ""
+      "actual": "3.4%"
     },
     {
       "title": "توقعات سعر الفائدة - حاليًا (الربع 4)",
       "country": "USD",
       "date": "2026-12-09T00:00:00+03:00",
       "impact": "Medium",
-      "forecast": "",
+      "forecast": "4.1%",
       "previous": "4.1%",
-      "actual": ""
+      "actual": "4.1%"
     },
     {
       "title": "المؤتمر الصحفي لمجلس الاحتياطي الفدرالي",
@@ -495,7 +486,7 @@
       "impact": "High",
       "forecast": "",
       "previous": "4.50%",
-      "actual": ""
+      "actual": "4.75%"
     },
     {
       "title": "قرار الفائدة",
@@ -504,7 +495,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "3.50%",
-      "actual": ""
+      "actual": "4.00%"
     },
     {
       "title": "قرار سعر الفائدة",
@@ -513,7 +504,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "3.90%",
-      "actual": ""
+      "actual": "4.15%"
     },
     {
       "title": "قرار الفائدة",
@@ -522,7 +513,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "4.75%",
-      "actual": ""
+      "actual": "5.00%"
     },
     {
       "title": "قرار الفائدة (شهريا)",
@@ -531,7 +522,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "4.60%",
-      "actual": ""
+      "actual": "4.85%"
     },
     {
       "title": "الهجرة الدائمة / طويلة الأجل (أكتوبر)",
@@ -539,8 +530,8 @@
       "date": "2026-12-09T00:00:00+03:00",
       "impact": "Low",
       "forecast": "",
-      "previous": "2,290",
-      "actual": ""
+      "previous": "2,700",
+      "actual": "2,810"
     },
     {
       "title": "الهجرة الخارجية والزوار (أكتوبر)",
@@ -549,7 +540,7 @@
       "impact": "Low",
       "forecast": "",
       "previous": "9.80%",
-      "actual": ""
+      "actual": "9.70%"
     },
     {
       "title": "معدل رحلات الزائرين الى البلاد (شهريا)",
@@ -557,8 +548,8 @@
       "date": "2026-12-09T00:00:00+03:00",
       "impact": "Low",
       "forecast": "",
-      "previous": "2.6%",
-      "actual": ""
+      "previous": "2.7%",
+      "actual": "1.0%"
     },
     {
       "title": "مؤشر شروط التصنيع الكبيرة (BSI) (الربع 4)",
