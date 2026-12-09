@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-09T00:37:12.458543+00:00",
+  "updated_at": "2026-12-09T11:56:01.598195+00:00",
   "source": "Google News RSS",
   "translation": "MyMemory (automated, when available)",
   "items": [
+    {
+      "title_ar": "الأسواق اليوم | تراجع الذهب والنفط وصعود الدولار قبيل قرار الفائدة - العربي الجديد",
+      "title_en": "Today's Markets | Gold and Oil Decline, Dollar Rises Ahead of Interest Rate Decision - Al-Araby Al-Jadeed",
+      "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPdGFNZm1fWXJ4U1VoZ01jb2x5VnNyeWxaWUJfNEYxVEJpcjRpWkxVN0FZa2p4azFVWks4ZkVXcWR6SllYcENyVFdlVkpuZnlRNmNCS0ZOYldpajdzbWxmQ1lqckM4R0FDczZNRXhkYUVxQm0xMTBWUGdSSTdFcm5VNXhKR3BXRWtkVFRQMnl2cHgzaXNkVDBkLUZaNUtXa01qZGM5ZmpZdnptemg1SDh0bEdDMmF1d3lybzhEOUVUMEh3TUpfTG5MaEFBRTNNWXh2ZWJpTkJ6TGF2aS1iMDlrLVdHU2RLV0JvYXVoeWNGWWRqYV9nSGhUclRfejNpeDNadTNUc2RNTkhBNi02bWFKdjc0M19fUDBlalRadS1kS1kzRTVVSGcyUDdDemtXMTRwUkI1anpwZ05KWWxKNExESjhLMDRUY0R3bk8xUVptdUdKZ0ZmU3Yxdm5GMGZRTDJXbE4yNTVFellBTFBKbDFBNVhXRW1CYVlTUTJLdEdqLTFCVFI3bTlKT2dFSHN6VThsemFHWV96RU96Yjg4MmdMLTcySk1KYTRuY2VfdXJYanZJWlprcTI1ejhST3QtZDR5VlRxenloV2xlSVFRcGNmWGlIQ2NpRlhVLXcweGg5aFlURXJybU4zOWtJQ0doWTlSSEtMR0hxQXZXRGVUX1RtN1hTazBDQTVmQy1zaTJn0gGTBEFVX3lxTFBzV3hKTEZkSzVmLVRBMnZZWlNQNkVJalhnM002WHl2Vkw4S1VOV0w1elgycHZvUU1BSUE4ZzhrWWpoYnQySG9aSGFHRnNVbjY4dnh5bzlBRkp0ZnlwcV9UTVFMMVh4WjRoclhySDhZYXNjc3pseDVtR1QtRDNHcHJVV3VfREVNd2ZPbC1maUNCWFR2amM0TFZOX1EyVThCQkh3a19LbjVZWFhVdFk3TGZuUUlDUVFCYUxnV3puOHBxMTlyaFYyMko1elBvamstVmR0T2FXeVdHZkdPbVRFa0V3WUwtbXBQdF9mc0V0cWFKMFZsNGhZcWp3a0hBUUJfY1R1bUNLdEgteWpwd3N2NWdhNmFNYjd6dkRQZUFkSmlPREYwWk9vYWxRNVVMbGt5ckx5VVh1eVQxS1p0SkdTOHlhT3plNEdUNXhaRmJQVU8zcHNWcTJKdGlsUGFlVkZMb2tsMlNXVmNBdVA5NVZNLXAzOFczTnVXZFZGc1o4SDh4RDBjSmk2YXQzZ0xqOU9GaVE4NzN1U25YUUtEbnNYZVNHNU5VSVJ4cXFDeE1kY1ZqaU1QWUJCZElXcmhubHJnLVVlZk11bjFRNXdjZ2doMjA0eHdoWEZTY084dHZiVFhCZ0NJcTF3N090Q3RjeFUwRG5oaTZHUHduQmxhMlluQy1BeGpOTUhka0FoOUJMNVAtZkc0WQ?oc=5",
+      "source": "العربي الجديد",
+      "published_at": "Wed, 09 Dec 2026 09:50:24 GMT"
+    },
     {
       "title_ar": "الذهب والدولار يتراجعان والنفط يرتفع.. ماذا حدث في الأسواق العالمية؟ - Masrawy",
       "title_en": "Gold and the dollar are declining, while oil is rising. What happened in global markets? - Masrawy",
@@ -11,11 +18,11 @@
       "published_at": "Mon, 07 Dec 2026 12:55:00 GMT"
     },
     {
-      "title_ar": "الأسواق اليوم | استقرار الذهب وصعود النفط وسط مخاوف بشأن الإمدادات - العربي الجديد",
-      "title_en": "Markets Today | Gold Stabilizes and Oil Rises Amid Supply Concerns - Al-Araby Al-Jadeed",
-      "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxNNDZ2azZMOEZ1S1FLb2NKNU9nbW81Sko1TjVYbER0XzZMalZGX2o4MDdrTlItMEpocjlxYTBudzIzSGVkTlZraFhzYWpCcWF1elYwWWJmZTJubUZhSy15TzMySkJoWXYyTlFMS0Jma0c0Nk53c3NJS3pya0ZYMDBVWnhXcDZPY29XbHNTNTl5NDJ0alBkNFR0OVlVVXV0OU44eTQ4d0ZuamhDTW93bUYwdUw0TGZzX1lrZ2o3LW9CdlFkX1lJcGZOd1VaM000NlVYWEtsNUhXWkduRlNrbGktZGZZdlhyclIwdkVRWlVIODVxbGVxZ1hJcEdadnd4ZGhuUG53Y2ZZVG5BUDFWYkJpWmVaYlFkblh4UmhPWEtHTFY1N3Baa0xZckdFaVJ2M2lNR1EzTGxVVGZvT21LLWR1cUQ3b2huWXo1a2ZkV0hNMjFEMDQwR1RiYVdfUVJnSmxMU0ZtalFfWWJDaTdfMjFBLVRSMnFfbnpBQlJTVUZYSW9wZVU5V2VRLVV2ZDFMcVdIcUMxb3V0VWxXNTU5RGtFbnZqSGlObTZjUUR1SkppaHNXVUI2aFpUeVN4bUFRNlBwVU5pX1FiUXNhdlh2YlFFMWNsOHdGWmNQNnJxSHpudThxYTBBZHQxdG9xci01Qk1rMFg5UFVfd2R5OURNX0hNX2Y1MWFYOWRxN0hyZDVB0gGTBEFVX3lxTE1hSnFCUTBMeWlyODNPNFlWbVJaVE9zdVJfR0c3RXVvTUtlaF9Rb0tMWWluZXdQSXhNbEVQVjRYLXptSm1nRTVidG9abWxxWFZzWXFfWWU0QllMLWFfdnVCYUhBZUt2ZFEtNXBDN3hJbHc4VnZ2WXlTRTk0bkMzS2hKSFZKb0xhdXdmZ0xaNnNLM2JWLWJfY0lDbTR2b0JhWFBlcmJ0MFY3aktESjhhdjkxSFdIY05SdDhGbW5YaWJLZlp0aDV3aXZqVXVBbU5IbjQ3VmhEM2NUWFU0MEZwRDBUVmhFM0dsVGF0ZVFVaG1zUmxQQTBBbGFTZ0lqVTFvakhaYk0xbXNIZ1c1SmFPTFpEeTVrd1BQaGl0MmlLQXRxTDk2VWM0THVEVEV5dFZxSHl0clNKZWd5aTRMcG95dmhyTENDMXQxWG8xdzNPWjZWeUpzUF9PN2pCMlFwck9YUmlZYWppeHBoZ0hFdjFoRldIc0hVb016X3RrV0JOc1RWWFJfQTRmMm1adGVWbTVDUGkxeHY0Z21fUHNnQ3duV0hNc2tSVkNVV2xiMVRRUDB0T3loWTI2NXd6UWJQcVF2RXVXeUpzSDlZQ2daV2o0QzF4X2JLM1o2bG82RUxoUnVIdGtKN0pOcm5FVzVnTkxuMWZqWE04X0pWbmJNY3dXNzJIRGQ5QU4tby1PZjJPSnMzM2tpSQ?oc=5",
-      "source": "العربي الجديد",
-      "published_at": "Mon, 07 Dec 2026 07:53:45 GMT"
+      "title_ar": "تحديثات الأسواق العالمية: الأسهم، الذهب، النفط والدولار اليوم - annahar.com",
+      "title_en": "Global Market Updates: Stocks, Gold, Oil and the Dollar Today - annahar.com",
+      "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxORGJsUG05bEllRDBCSkw1SEtDc3ROUWsyWVA0b0syaWxDck5VcE81d19Eb2FJOVNIenJVQWg2MG9QanIwd2NSbDBMYzR2Tmp3V0EtWXpHV2ZqQlpUOE1TYkJYaDE0YlhiX3d5Vy1lQ1dGZUwyNzNfSHd3a2lDbFo5V1p0Z0VOYnkyU0ZsZUNZYnFWOFJzcFRHbXdwQmRUUnVuWlUzVTNLUnFQdGJ5OW50U3pYTGVLSWw2WDR5Zk9tYTZua1hBVWRoQ3RsanhIQmVvNVVsU0U4dzZzRk9CbmxRQkZ4QTc5UHBLdGh0T2htM3IyZ0tSU2Q1OVNPWjVRdmtybXhCWmJrc29nbmNpcGNWMVFmVUFua0E5M2hSdWQ2RklJOW14cWM4dXpfb21Id3c2R3BjOTUwcjRZWUotT1RuOWFzcXdmT2REaEh2Mlh5WXZLQmhwejBQV0tuNnNxeV9mbmNQdVZKVHJuaFp4eENoME5yRlNWaWZyN1hwRDAtdWs4U2JUOTFoN29EU3VvNkdYcXF1Ym01Wm5PbGNSSmRSNG1zZWkzR1lFQ09rczBheXZVQndCQy1pVW1mOTQ1Tnp1Z0pEa2FBQ2Z0UXFDNTFSbkk3MGN2Y2xCN2xrd05uX1c3bHc5d3pFWEhjd1NOWGdvY0lnNVJXQzFMNGZJdWtRbUZ3X0Nwd01rLUpkLTRR?oc=5",
+      "source": "annahar.com",
+      "published_at": "Sat, 05 Dec 2026 10:03:00 GMT"
     },
     {
       "title_ar": "تراجع أسعار الذهب والنفط عالمياً وسط هيمنة الدولار ووفرة الإمدادات الأمريكية - جريدة القدس",
@@ -32,18 +39,18 @@
       "published_at": "Mon, 23 Nov 2026 08:00:00 GMT"
     },
     {
-      "title_ar": "اجتماع الفيدرالي يشعل ترقب الأسواق.. ماذا ينتظر الذهب والنفط والدولار؟ - شبكة تواصل الإخبارية",
-      "title_en": "The Federal Reserve meeting sparks market anticipation. What lies ahead for gold, oil, and the dollar? - Tawasol News Network",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwUXhjamR3UUtUVUppREdqTExzVmt5U3lHbzRxaUlxdTBqVTVkeU9SXzJVNi1SN0xDSDFlcy1Rb0hTQnlKWU54bThQMDhqR0FUSzY0?oc=5",
-      "source": "شبكة تواصل الإخبارية",
-      "published_at": "Tue, 08 Dec 2026 08:37:18 GMT"
+      "title_ar": "النفط والذهب يرتفعان في التعاملات الآسيوية وسط توقعات بخسائر شهرية - aleqtsad.org",
+      "title_en": "Oil and gold rise in Asian trading amid expectations of monthly losses - aleqtsad.org",
+      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNU2U4UFFxZjh1MENYZGY5TDVmaUNqTnBKVm5pYnFxOVZYd010UTRYRm1tS1pGYy1kY0ZGcjF6WEFsLVBGbEEtODRNLXZ4RXQtTHNBenBpdjdKc0xiRkpZOGVnbkxLOVg0VnRrLXIzakZqeGpnbGNDVDlGTml6OEVOempKZlBBOGlBQ29QSW5mQmZPREhad2tOVm9hcVVib3hrOUk3S1I1WnhJUW5TUGY0Mi01ZW9OMlU1SEhWT25PQmhLbm9MRDBOVE1lOWlaeHc4RHlOVXFHOTJjSVJxT2Y3bmlnOWdia25mdEsxTmZSVF95TldrbkptTnhybjd6OFBsR3NkLVJKNW9JWmFqVTVBUFd3dzdGMVEzRkFuNXZsQkF4UEtmTUt3dy0tcl8weTg0V29RVldLeEVySjhXZUhUT0lPMURkdw?oc=5",
+      "source": "aleqtsad.org",
+      "published_at": "Mon, 30 Nov 2026 10:18:27 GMT"
     },
     {
-      "title_ar": "الذهب يرتفع بدعم تراجع النفط والدولار... والأسواق تترقب بيانات التضخم الأميركية - الشرق الأوسط",
-      "title_en": "Gold rises on the back of falling oil prices and the dollar... Markets await U.S. inflation data - Middle East",
-      "link": "https://news.google.com/rss/articles/CBMinwVBVV95cUxPeGh3dFRSUnFLNHFvZEZEbnV5SUlEcW9PUEV1dVBNSGtJTWdqQjFWWFlSb3dGdEtPcGNNYkNZeWxKTVRNdGkxV3dFZS16RlNBejYxUjlBQTZHdm1IX1FTdEc2S2w1d1NxcVJNbXV5T0tLRkFXUllfZVVqTGdOSUtmTFdwTkpOOUhsWjJPSF9pMm9iSkFuNHMweHhRZ1dKcnVpQWt0bFF5QXNmUEJvblhoZEJDUi0wSGVwMWhzVE9QTTNzOEYwRFpNQWZ3dDJtV0RDRXFOem95UVZKeHpHTm1zSHJzc2NiSEZ2NkxKQ0RTeXRlZVFXenZ5VklKcDNqdmhmVFVla0RNNFRPVGdtQmQ5VjhENDM3VXoyNDBsVllFclVJN3NQdlFrRHc0TmVhZU9MaERvR1hsZk0teXR2bUN2VkN5WV9zMjNYRzVIZENhdl9XTUZzN0N2d19LLU1EaU9ZNUVXTmRTYmpUajNzdFZPcHlxRFlPeG1rOWpKa1h2Z21zblI1bHRMUlJDSWpyWmhwSHlPUXhIVnhOakJFTHJwbXp6ZHBtalBMcnNLc0hGRURxSzZ3WDVFYTNnSzhYeE9vX2lwRDB3STIxeHhiTllZeXp0Y0JFSkJ1Y3dhbU94V3FsSWlKU1RqSFpiLXY2a2ZBT2lFcnNCRzF0aDJxVTJWRE5JaFptNkFneW5uNkVZZ0dpamxnWE54RWNRWjVNQ3NBV3hienV0WnpRS1pGQkJ4Q3I0SUlKU0xKOUtHUHBqdEVDTkRUT1lWOThmNThFQnludTBaWTFFaVJoN0pwa3huR1VIOWx6bnFGQzJsanA3Tkxaald4QVdSOG5Ya01sMHZmTlpNR011MFkzZEhPMUZodWZ6ekxTT2h6UFZrSDJrbw?oc=5",
-      "source": "الشرق الأوسط",
-      "published_at": "Sun, 11 Oct 2026 07:00:00 GMT"
+      "title_ar": "الأسواق اليوم | استقرار الذهب وصعود النفط وسط مخاوف بشأن الإمدادات - العربي الجديد",
+      "title_en": "Markets Today | Gold Stabilizes and Oil Rises Amid Supply Concerns - Al-Araby Al-Jadeed",
+      "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxNNDZ2azZMOEZ1S1FLb2NKNU9nbW81Sko1TjVYbER0XzZMalZGX2o4MDdrTlItMEpocjlxYTBudzIzSGVkTlZraFhzYWpCcWF1elYwWWJmZTJubUZhSy15TzMySkJoWXYyTlFMS0Jma0c0Nk53c3NJS3pya0ZYMDBVWnhXcDZPY29XbHNTNTl5NDJ0alBkNFR0OVlVVXV0OU44eTQ4d0ZuamhDTW93bUYwdUw0TGZzX1lrZ2o3LW9CdlFkX1lJcGZOd1VaM000NlVYWEtsNUhXWkduRlNrbGktZGZZdlhyclIwdkVRWlVIODVxbGVxZ1hJcEdadnd4ZGhuUG53Y2ZZVG5BUDFWYkJpWmVaYlFkblh4UmhPWEtHTFY1N3Baa0xZckdFaVJ2M2lNR1EzTGxVVGZvT21LLWR1cUQ3b2huWXo1a2ZkV0hNMjFEMDQwR1RiYVdfUVJnSmxMU0ZtalFfWWJDaTdfMjFBLVRSMnFfbnpBQlJTVUZYSW9wZVU5V2VRLVV2ZDFMcVdIcUMxb3V0VWxXNTU5RGtFbnZqSGlObTZjUUR1SkppaHNXVUI2aFpUeVN4bUFRNlBwVU5pX1FiUXNhdlh2YlFFMWNsOHdGWmNQNnJxSHpudThxYTBBZHQxdG9xci01Qk1rMFg5UFVfd2R5OURNX0hNX2Y1MWFYOWRxN0hyZDVB0gGTBEFVX3lxTE1hSnFCUTBMeWlyODNPNFlWbVJaVE9zdVJfR0c3RXVvTUtlaF9Rb0tMWWluZXdQSXhNbEVQVjRYLXptSm1nRTVidG9abWxxWFZzWXFfWWU0QllMLWFfdnVCYUhBZUt2ZFEtNXBDN3hJbHc4VnZ2WXlTRTk0bkMzS2hKSFZKb0xhdXdmZ0xaNnNLM2JWLWJfY0lDbTR2b0JhWFBlcmJ0MFY3aktESjhhdjkxSFdIY05SdDhGbW5YaWJLZlp0aDV3aXZqVXVBbU5IbjQ3VmhEM2NUWFU0MEZwRDBUVmhFM0dsVGF0ZVFVaG1zUmxQQTBBbGFTZ0lqVTFvakhaYk0xbXNIZ1c1SmFPTFpEeTVrd1BQaGl0MmlLQXRxTDk2VWM0THVEVEV5dFZxSHl0clNKZWd5aTRMcG95dmhyTENDMXQxWG8xdzNPWjZWeUpzUF9PN2pCMlFwck9YUmlZYWppeHBoZ0hFdjFoRldIc0hVb016X3RrV0JOc1RWWFJfQTRmMm1adGVWbTVDUGkxeHY0Z21fUHNnQ3duV0hNc2tSVkNVV2xiMVRRUDB0T3loWTI2NXd6UWJQcVF2RXVXeUpzSDlZQ2daV2o0QzF4X2JLM1o2bG82RUxoUnVIdGtKN0pOcm5FVzVnTkxuMWZqWE04X0pWbmJNY3dXNzJIRGQ5QU4tby1PZjJPSnMzM2tpSQ?oc=5",
+      "source": "العربي الجديد",
+      "published_at": "Mon, 07 Dec 2026 07:53:45 GMT"
     },
     {
       "title_ar": "الأسواق اليوم| استقرار النفط وارتفاع الذهب والدولار عند ذروة 19 شهرا - العربي الجديد",
@@ -51,13 +58,6 @@
       "link": "https://news.google.com/rss/articles/CBMijARBVV95cUxQaDJFbTB4eWxVek05YTkwdzhCazVLVHVvUTZrQldpSVAzWmNPYWVMeXhxcTJIRzZFWExPVXp6UEpRUXNNQTBrSGlBcXdfeFlOLUx3ekFtZzVhNDVSYTZhM0lnY1VlOV9Hc3UwMGpSb3BGVVRLS1Z1Z2RicnBpUmhwMHRPTG9WYW9wUndPenNCRE0xYkVMRl9PWWJ1Y1dYVUpSSGFZZHUtT2EzYmpwN3BXbnFwNV9TNzNya19BQXpKODJoQnI4b2MzMllPbW1tR1prOWJIcmZfTWptbDMzNGlEVm91cTdQcW1JakZrUW1IWE5aVHhHd0tmN0tpd29NZzRiNUNxRU5mZjhESDBTc1Z4cVB1Nmw3dGVtLUU5Ymt1RXJaWUVDaDlaanNpSG9zNEFhRlVwWTZkSHVLbC1OR3dmSWNDLWNFNDFsc3EzWUxCaFVqUmxaamkwSUZZT0h0ZEFJNmlPQjl1cS1SdTJzQmxjaGRub25WV3hMdjBNSGdHTVlnVzdkb0Y5UVhTNm1FM1ExOWpOMS1zdlVETUk5Qm5UaXBIaU9EeUJQMDdVX2tMd3lYdXhKNGhwdDRqY2tpNGVicDNGT3VXYUZQZVJYZ0U0MG1yTDVGTFQzcklXQXVhUW01S25QMTNiSFctTjItWUxob3Fad3FJZVhEMmVORENqb2ppcHRaSWkzVjVOeQ?oc=5",
       "source": "العربي الجديد",
       "published_at": "Thu, 19 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title_ar": "النفط والذهب يرتفعان في التعاملات الآسيوية وسط توقعات بخسائر شهرية - aleqtsad.org",
-      "title_en": "Oil and gold rise in Asian trading amid expectations of monthly losses - aleqtsad.org",
-      "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNU2U4UFFxZjh1MENYZGY5TDVmaUNqTnBKVm5pYnFxOVZYd010UTRYRm1tS1pGYy1kY0ZGcjF6WEFsLVBGbEEtODRNLXZ4RXQtTHNBenBpdjdKc0xiRkpZOGVnbkxLOVg0VnRrLXIzakZqeGpnbGNDVDlGTml6OEVOempKZlBBOGlBQ29QSW5mQmZPREhad2tOVm9hcVVib3hrOUk3S1I1WnhJUW5TUGY0Mi01ZW9OMlU1SEhWT25PQmhLbm9MRDBOVE1lOWlaeHc4RHlOVXFHOTJjSVJxT2Y3bmlnOWdia25mdEsxTmZSVF95TldrbkptTnhybjd6OFBsR3NkLVJKNW9JWmFqVTVBUFd3dzdGMVEzRkFuNXZsQkF4UEtmTUt3dy0tcl8weTg0V29RVldLeEVySjhXZUhUT0lPMURkdw?oc=5",
-      "source": "aleqtsad.org",
-      "published_at": "Mon, 30 Nov 2026 10:18:27 GMT"
     }
   ]
 }
