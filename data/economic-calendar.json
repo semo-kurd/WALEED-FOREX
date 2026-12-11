@@ -1,500 +1,617 @@
 {
-  "updated_at": "2026-12-10T11:31:36.597914+00:00",
+  "updated_at": "2026-12-11T04:43:03.757508+00:00",
   "source": "Investing.com (السعودية)",
   "events": [
     {
-      "title": "مزاد سندات اليابان JGB لمدة 5 سنوات",
+      "title": "طومسون رويترز IPSOS PCSI (ديسمبر)",
+      "country": "AUD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "44.06",
+      "actual": "43.50"
+    },
+    {
+      "title": "طومسون رويترز IPSOS PCSI (ديسمبر)",
       "country": "JPY",
-      "date": "2026-12-10T00:00:00+03:00",
+      "date": "2026-12-11T00:00:00+03:00",
       "impact": "Low",
       "forecast": "",
-      "previous": "2.186%",
-      "actual": "2.067%"
+      "previous": "37.67",
+      "actual": "38.07"
     },
     {
-      "title": "مؤشر أسعار المستهلكين (سنويا) (نوفمبر)",
-      "country": "EGP",
-      "date": "2026-12-10T00:00:00+03:00",
+      "title": "طومسون رويترز الصيني IPSOS PCSI (ديسمبر)",
+      "country": "CNY",
+      "date": "2026-12-11T00:00:00+03:00",
       "impact": "Low",
-      "forecast": "13.10%",
-      "previous": "12.70%",
-      "actual": "14.30%"
+      "forecast": "",
+      "previous": "70.44",
+      "actual": "75.00"
     },
     {
-      "title": "مؤشر أسعار المستهلكين الألماني (شهريا) (نوفمبر)",
-      "country": "EUR",
-      "date": "2026-12-10T00:00:00+03:00",
+      "title": "الناتج الإجمالي المحلي (شهريا) (أكتوبر)",
+      "country": "GBP",
+      "date": "2026-12-11T00:00:00+03:00",
       "impact": "High",
-      "forecast": "-0.5%",
-      "previous": "-0.2%",
-      "actual": "-0.5%"
+      "forecast": "0.1%",
+      "previous": "0.2%",
+      "actual": ""
     },
     {
-      "title": "مؤشر أسعار المستهلكين الألماني (سنويا) (نوفمبر)",
-      "country": "EUR",
-      "date": "2026-12-10T00:00:00+03:00",
+      "title": "مؤشر الإنتاج التصنيعي (شهريا) (أكتوبر)",
+      "country": "GBP",
+      "date": "2026-12-11T00:00:00+03:00",
       "impact": "Medium",
-      "forecast": "2.6%",
-      "previous": "2.8%",
-      "actual": "2.6%"
+      "forecast": "-0.1%",
+      "previous": "0.7%",
+      "actual": ""
     },
     {
-      "title": "المؤشر المنسق لأسعار المستهلك الألماني (شهريا) (نوفمبر)",
-      "country": "EUR",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "-0.6%",
-      "previous": "-0.1%",
-      "actual": "-0.6%"
+      "title": "معدل تغير الناتج الإجمالي المحلي GDP على أساس شهري 3M/3M (أكتوبر)",
+      "country": "GBP",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "0.1%",
+      "previous": "0.7%",
+      "actual": ""
     },
     {
-      "title": "المؤشر المنسق لأسعار المستهلك الألماني (سنويا) (نوفمبر)",
-      "country": "EUR",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "2.7%",
-      "previous": "2.8%",
-      "actual": "2.7%"
-    },
-    {
-      "title": "الإنتاج الصناعي (سنويا) (أكتوبر)",
-      "country": "TRY",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
+      "title": "الميزان التجاري خارج الإتحاد الأوروبي (أكتوبر)",
+      "country": "GBP",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
       "forecast": "",
-      "previous": "2.7%",
-      "actual": "2.6%"
+      "previous": "-8.99B",
+      "actual": ""
+    },
+    {
+      "title": "الناتج الإجمالي المحلي السنوي (أكتوبر)",
+      "country": "GBP",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "-21.00B",
+      "previous": "-22.29B",
+      "actual": ""
     },
     {
       "title": "الإنتاج الصناعي (شهريا) (أكتوبر)",
-      "country": "TRY",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "8.10%",
-      "actual": "-0.80%"
-    },
-    {
-      "title": "قرار الفائدة الصادر عن البنك المركزي السويسري (الربع 4)",
-      "country": "CHF",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "High",
-      "forecast": "0.00%",
-      "previous": "0.00%",
-      "actual": "0.00%"
-    },
-    {
-      "title": "تقييم السياسة النقدية للبنك الوطني السويسري",
-      "country": "CHF",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
-    },
-    {
-      "title": "المؤتمر الصحفي للبنك الوطني السويسري",
-      "country": "CHF",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "High",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
-    },
-    {
-      "title": "مزاد سندات إسبانيا Obligacion لمدة 30 سنة",
-      "country": "EUR",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "4.286%",
-      "actual": "4.288%"
-    },
-    {
-      "title": "مزاد سندات إسبانيا Bonos لمدة 3 سنوات",
-      "country": "EUR",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "3.313%",
-      "actual": "3.091%"
-    },
-    {
-      "title": "اجتماع مجموعة اليورو (Eurogroup)",
-      "country": "EUR",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
-    },
-    {
-      "title": "مزاد سندات إيطاليا BOT لمدة 12 شهر",
-      "country": "EUR",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "3.207%",
-      "actual": "3.192%"
-    },
-    {
-      "title": "مزاد سندات إنجلترا Gilt لمدة 5 سنوات",
       "country": "GBP",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "4.944%",
-      "actual": "4.852%"
-    },
-    {
-      "title": "طومسون رويترز IPSOS PCSI (ديسمبر)",
-      "country": "GBP",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "44.0",
-      "actual": "44.0"
-    },
-    {
-      "title": "طومسون رويترز الإيطالي IPSOS PCSI (ديسمبر)",
-      "country": "EUR",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "41.40",
-      "actual": "43.64"
-    },
-    {
-      "title": "طومسون رويترز الألماني IPSOS PCSI (ديسمبر)",
-      "country": "EUR",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "41.95",
-      "actual": "41.62"
-    },
-    {
-      "title": "طومسون رويترز الفرنسي IPSOS PCSI (ديسمبر)",
-      "country": "EUR",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "37.90",
-      "actual": "39.35"
-    },
-    {
-      "title": "طومسون رويترز IPSOS PCSI (ديسمبر)",
-      "country": "EUR",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "47.55",
-      "actual": "49.76"
-    },
-    {
-      "title": "طومسون رويترز IPSOS PCSI (ديسمبر)",
-      "country": "SAR",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "70.03",
-      "actual": "70.02"
-    },
-    {
-      "title": "سعر الفائدة على سعر الليرة التركية خلال أسبوع (الريبو) (ديسمبر)",
-      "country": "TRY",
-      "date": "2026-12-10T00:00:00+03:00",
+      "date": "2026-12-11T00:00:00+03:00",
       "impact": "Medium",
-      "forecast": "36.00%",
-      "previous": "36.00%",
-      "actual": "36.00%"
-    },
-    {
-      "title": "تركيا - سعر فائدة الاقتراض خلال الليلة الماضية (ديسمبر)",
-      "country": "TRY",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "34.50%",
-      "actual": "34.50%"
-    },
-    {
-      "title": "طومسون رويترز التركي IPSOS PCSI (ديسمبر)",
-      "country": "TRY",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "36.7",
-      "actual": "35.1"
-    },
-    {
-      "title": "سعر فائدة الإقراض التركي أثناء الليلة الماضية (ديسمبر)",
-      "country": "TRY",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "39.00%",
-      "actual": "39.00%"
-    },
-    {
-      "title": "إجمالي احتياطيات العملات الأجنبية",
-      "country": "TRY",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "50.33B",
-      "actual": ""
-    },
-    {
-      "title": "صافي احتياطيات العملات الأجنبية",
-      "country": "TRY",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "27.11%",
-      "actual": ""
-    },
-    {
-      "title": "مؤشر أسعار المستهلكين الأساسي (باستثناء الغذاء والطاقة) (سنويا) (نوفمبر)",
-      "country": "EGP",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "13.10%",
-      "actual": ""
-    },
-    {
-      "title": "مؤشر أسعار المستهلكين الأساسي (باستثناء الغذاء والطاقة) (شهريا) (نوفمبر)",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "High",
-      "forecast": "0.2%",
+      "forecast": "0.0%",
       "previous": "0.3%",
       "actual": ""
     },
     {
-      "title": "مؤشر أسعار المستهلكين (سنويا) (نوفمبر)",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "High",
-      "forecast": "3.7%",
-      "previous": "3.7%",
+      "title": "مؤشر الإنتاج التصنيعي (سنويا) (أكتوبر)",
+      "country": "GBP",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "4.4%",
       "actual": ""
     },
     {
-      "title": "مؤشر أسعار المستهلكين (شهريا) (نوفمبر)",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "High",
-      "forecast": "-0.1%",
+      "title": "الإنتاج الصناعي (سنويا) (أكتوبر)",
+      "country": "GBP",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "3.1%",
+      "actual": ""
+    },
+    {
+      "title": "إنتاج قطاع الإنشاءات (شهريا) (أكتوبر)",
+      "country": "GBP",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "-0.4%",
+      "previous": "0.8%",
+      "actual": ""
+    },
+    {
+      "title": "بيانات البنية التحتية البريطانية (سنويا) (أكتوبر)",
+      "country": "GBP",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-1.5%",
+      "actual": ""
+    },
+    {
+      "title": "الناتج الإجمالي المحلي (سنويا) (أكتوبر)",
+      "country": "GBP",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "2.1%",
+      "actual": ""
+    },
+    {
+      "title": "مؤشر الخدمات",
+      "country": "GBP",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "0.6%",
+      "previous": "0.9%",
+      "actual": ""
+    },
+    {
+      "title": "معدل البطالة (الربع 3)",
+      "country": "SGD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "2.0%",
+      "previous": "1.9%",
+      "actual": ""
+    },
+    {
+      "title": "مبيعات التجزئة التركية (شهريا) (أكتوبر)",
+      "country": "TRY",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "0.1%",
+      "actual": ""
+    },
+    {
+      "title": "مبيعات التجزئة التركية (سنويا) (أكتوبر)",
+      "country": "TRY",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "7.7%",
+      "actual": ""
+    },
+    {
+      "title": "توقعات نهاية العام لمؤشر أسعار المستهلكين (ديسمبر)",
+      "country": "TRY",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "30.04%",
+      "actual": ""
+    },
+    {
+      "title": "الحساب الجاري (دولار أميركي) (أكتوبر)",
+      "country": "TRY",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "2.72B",
+      "actual": ""
+    },
+    {
+      "title": "مؤشر أسعار المستهلكين الفرنسي (شهريا) (نوفمبر)",
+      "country": "EUR",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "-0.7%",
       "previous": "0.4%",
       "actual": ""
     },
     {
-      "title": "معدلات الشكاوى من البطالة",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "High",
-      "forecast": "192K",
-      "previous": "181K",
-      "actual": ""
-    },
-    {
-      "title": "مؤشر أسعار المستهلكين الأساسي (باستثناء الغذاء والطاقة) (سنويا) (نوفمبر)",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Medium",
-      "forecast": "2.9%",
-      "previous": "2.6%",
-      "actual": ""
-    },
-    {
-      "title": "تداعيات البطالة المستمرة",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Medium",
-      "forecast": "1,720K",
-      "previous": "1,730K",
-      "actual": ""
-    },
-    {
-      "title": "مؤشر أسعار المستهلكين (غير المعدل موسمياً) (نوفمبر)",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "335.89",
-      "previous": "337.51",
-      "actual": ""
-    },
-    {
-      "title": "مؤشر أسعار المستهلكين الأساسي (نوفمبر)",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "339.90",
-      "actual": ""
-    },
-    {
-      "title": "مؤشر أسعار المستهلكين، n.s.a (شهريا) (نوفمبر)",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "0.17%",
-      "actual": ""
-    },
-    {
-      "title": "مؤشر أسعار المستهلكين، s.a (نوفمبر)",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "337.48",
-      "actual": ""
-    },
-    {
-      "title": "الدخل الحقيقي (شهريا) (نوفمبر)",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "0.0%",
-      "actual": ""
-    },
-    {
-      "title": "متوسط طلبات إعانة البطالة في 4 أسابيع",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "194.00K",
-      "actual": ""
-    },
-    {
-      "title": "خطاب إلدرسون عضو المركزي الأوروبي",
+      "title": "المؤشر المنسّق لأسعار المستهلكين الفرنسي (شهريا) (نوفمبر)",
       "country": "EUR",
-      "date": "2026-12-10T00:00:00+03:00",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "-0.7%",
+      "previous": "-0.7%",
+      "actual": ""
+    },
+    {
+      "title": "المؤشر المنسّق لأسعار المستهلكين الفرنسي (سنويا) (نوفمبر)",
+      "country": "EUR",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "3.2%",
+      "previous": "3.2%",
+      "actual": ""
+    },
+    {
+      "title": "مؤشر أسعار المستهلكين (سنويا) (نوفمبر)",
+      "country": "EUR",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "2.90%",
+      "actual": ""
+    },
+    {
+      "title": "مؤشر أسعار المستهلكين (شهريا) (نوفمبر)",
+      "country": "EUR",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-0.70%",
+      "actual": ""
+    },
+    {
+      "title": "معدل التضخم (سنويا) (نوفمبر)",
+      "country": "EUR",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "3.40%",
+      "actual": ""
+    },
+    {
+      "title": "مؤشر أسعار المستهلكين الفرنسي (سنويا) (نوفمبر)",
+      "country": "EUR",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "2.9%",
+      "previous": "3.4%",
+      "actual": ""
+    },
+    {
+      "title": "القروض الجديدة (نوفمبر)",
+      "country": "CNY",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "-100.0B",
+      "actual": ""
+    },
+    {
+      "title": "العرض النقدي M2 (سنويا) (نوفمبر)",
+      "country": "CNY",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "7.1%",
+      "previous": "7.1%",
+      "actual": ""
+    },
+    {
+      "title": "معدل نمو القروض المستحقة (سنويا) (نوفمبر)",
+      "country": "CNY",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "4.6%",
+      "previous": "4.7%",
+      "actual": ""
+    },
+    {
+      "title": "إجمالي التمويل الاجتماعي الصيني (نوفمبر)",
+      "country": "CNY",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "1,900.0B",
+      "previous": "1,150.0B",
+      "actual": ""
+    },
+    {
+      "title": "التقرير الشهري لوكالة الطاقة الدولية",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
       "impact": "Medium",
       "forecast": "",
       "previous": "",
       "actual": ""
     },
     {
-      "title": "العرض النقدي M2 (سنويا) (أكتوبر)",
-      "country": "KWD",
-      "date": "2026-12-10T00:00:00+03:00",
+      "title": "الإنتاج الصناعي الإيطالي (سنويا) (أكتوبر)",
+      "country": "EUR",
+      "date": "2026-12-11T00:00:00+03:00",
       "impact": "Low",
       "forecast": "",
-      "previous": "1.60%",
+      "previous": "-0.1%",
       "actual": ""
     },
     {
-      "title": "مخزون الغاز الطبيعي",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
+      "title": "الإنتاج الصناعي الإيطالي (شهريا) (أكتوبر)",
+      "country": "EUR",
+      "date": "2026-12-11T00:00:00+03:00",
       "impact": "Low",
-      "forecast": "-27B",
-      "previous": "-24B",
+      "forecast": "-0.3%",
+      "previous": "1.2%",
       "actual": ""
     },
     {
-      "title": "مؤشر كليفلاند لأسعار المستهلكين (شهريا) (نوفمبر)",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "0.3%",
-      "actual": ""
-    },
-    {
-      "title": "مزاد سندات Bill لمدة 4 أسابيع",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "4.100%",
-      "actual": ""
-    },
-    {
-      "title": "مزاد سندات Bill لمدة 8 أسابيع",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "4.160%",
-      "actual": ""
-    },
-    {
-      "title": "تقرير تقديرات العرض والطلب الزراعية بالعالم",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "",
-      "actual": ""
-    },
-    {
-      "title": "مزاد السندات الأمريكية لمدة 30 سنة",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Medium",
-      "forecast": "",
-      "previous": "5.441%",
-      "actual": ""
-    },
-    {
-      "title": "الموازنة العامة للخزينة الفديرالية (نوفمبر)",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Medium",
-      "forecast": "-264.7B",
-      "previous": "-404.0B",
-      "actual": ""
-    },
-    {
-      "title": "العرض النقدي M3 (سنويا) (أكتوبر)",
-      "country": "AED",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "12.30%",
-      "actual": ""
-    },
-    {
-      "title": "قروض القطاع الخاص (سنويا) (أكتوبر)",
-      "country": "AED",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "17.31%",
-      "actual": ""
-    },
-    {
-      "title": "الميزانية العمومية للاحتياطي الفيدرالي",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "High",
-      "forecast": "",
-      "previous": "6,738B",
-      "actual": ""
-    },
-    {
-      "title": "أرصدة الاحتياطي لدى البنوك الاحتياطية الفيدرالية",
-      "country": "USD",
-      "date": "2026-12-10T00:00:00+03:00",
-      "impact": "Low",
-      "forecast": "",
-      "previous": "2.911T",
-      "actual": ""
-    },
-    {
-      "title": "مؤشر مديري المشتريات النيوزيلندي للأعمال (نوفمبر)",
+      "title": "الموازنة العامة للحكومة (يوليو)",
       "country": "NZD",
-      "date": "2026-12-10T00:00:00+03:00",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-9.310B",
+      "actual": ""
+    },
+    {
+      "title": "توقعات صافي الدين (يوليو)",
+      "country": "NZD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "42.40%",
+      "actual": ""
+    },
+    {
+      "title": "التوقعات الإقتصادية (يوليو)",
+      "country": "NZD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-15.060B",
+      "actual": ""
+    },
+    {
+      "title": "توقعات التضخم",
+      "country": "GBP",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "3.2%",
+      "actual": ""
+    },
+    {
+      "title": "معدل البطالة الإيطالية (ربع سنوي)",
+      "country": "EUR",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "5.6%",
+      "previous": "5.6%",
+      "actual": ""
+    },
+    {
+      "title": "اجتماعات مجلس الشؤون الاقتصادية والمالية (ECOFIN)",
+      "country": "EUR",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "actual": ""
+    },
+    {
+      "title": "NIESR متعقب الناتج الإجمالي المحلي الشهري (نوفمبر)",
+      "country": "GBP",
+      "date": "2026-12-11T00:00:00+03:00",
       "impact": "Medium",
       "forecast": "",
-      "previous": "54.9",
+      "previous": "0.6%",
+      "actual": ""
+    },
+    {
+      "title": "رصيد الحساب الجاري الألماني n.s.a (أكتوبر)",
+      "country": "EUR",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "18.7B",
+      "actual": ""
+    },
+    {
+      "title": "تصاريح البناء (شهريا) (أكتوبر)",
+      "country": "CAD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "1.3%",
+      "previous": "-4.1%",
+      "actual": ""
+    },
+    {
+      "title": "مبيعات السيارات الجديدة (شهريا) (أكتوبر)",
+      "country": "CAD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "180.5K",
+      "actual": ""
+    },
+    {
+      "title": "يتحدث جولسبي من الاحتياطي الفيدرالي",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "actual": ""
+    },
+    {
+      "title": "خطاب باركين - عضو اللجنة الفيدرالية للسوق المفتوحة",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "actual": ""
+    },
+    {
+      "title": "تقرير بيكر هيوز عن عدد منصات التنقيب عن النفط",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "470",
+      "actual": ""
+    },
+    {
+      "title": "مقياس بيكر هيوز الأمريكي لعدد الحفارات الإجمالي",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "607",
+      "actual": ""
+    },
+    {
+      "title": "حديث والر عضو مجلس محافظي الفيدرالي",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "",
+      "actual": ""
+    },
+    {
+      "title": "حديث كوك، محافظة بنك الاحتياطي الفيدرالي",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على الجنيه الاسترليني لدى هيئة تداول السلع والعقود المستقبلية",
+      "country": "GBP",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "-36.0K",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على مؤشر S&P 500 لدى هيئة تداول السلع والعقود المستقبلية",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "-41.4K",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على مؤشر ناسداك 100 لدى هيئة تداول السلع والعقود المستقبلية",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "15.8K",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على الذهب لدى هيئة تداول السلع والعقود المستقبلية",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "151.2K",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على النفط الخام الصادرة عن هيئة تداول العقود المستقبلية على السلع",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "41.6K",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على الألومنيوم لدى هيئة تداول السلع والعقود المستقبلية",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-2.3K",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على النحاس لدى هيئة تداول السلع والعقود المستقبلية",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "8.2K",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على الفضة لدى هيئة تداول السلع والعقود المستقبلية",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "14.5K",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على الغاز الطبيعي لدى هيئة تداول السلع والعقود المستقبلية (CFTC)",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-257.3K",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على القمح لدى هيئة تداول السلع والعقود المستقبلية (CFTC)",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-58.4K",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على الذرة لدى هيئة تداول السلع والعقود المستقبلية (CFTC)",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "22.0K",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على فول الصويا لدى هيئة تداول السلع والعقود المستقبلية (CFTC)",
+      "country": "USD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "168.0K",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على الدولار الكندي لدى هيئة تداول السلع والعقود المستقبلية",
+      "country": "CAD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-65.1K",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على الفرنك السويسري لدى هيئة تداول السلع والعقود المستقبلية",
+      "country": "CHF",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-8.3K",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على الدولار الأسترالي لدى هيئة تداول السلع والعقود المستقبلية",
+      "country": "AUD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "-167.4K",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على الين الياباني لدى هيئة تداول السلع والعقود المستقبلية",
+      "country": "JPY",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "90.6K",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على الدولار النيوزلندي لدى هيئة تداول السلع والعقود المستقبلية",
+      "country": "NZD",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Low",
+      "forecast": "",
+      "previous": "-58.8K",
+      "actual": ""
+    },
+    {
+      "title": "صافي مراكز المضاربة على اليورو لدى هيئة تداول السلع والعقود المستقبلية",
+      "country": "EUR",
+      "date": "2026-12-11T00:00:00+03:00",
+      "impact": "Medium",
+      "forecast": "",
+      "previous": "-95.1K",
       "actual": ""
     }
   ]
