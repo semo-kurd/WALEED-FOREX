@@ -1135,7 +1135,7 @@ body.page-broker .hero{display:none}
 
 .skip-link{position:fixed;top:8px;left:8px;z-index:10000;transform:translateY(-200%);background:#f2d28b;color:#07121c;padding:.65rem 1rem;border-radius:8px;font-weight:bold}.skip-link:focus{transform:translateY(0)}
 </style>
-<link rel="stylesheet" href="/assets/premium.css?v=20261110-23">
+<link rel="stylesheet" href="/assets/premium.css?v=20261110-24">
 <!-- Analytics (Plausible): create a free account at plausible.io with domain validvx.com to activate tracking. -->
 <script defer data-domain="validvx.com" src="https://plausible.io/js/script.js"></script>
 </head>
@@ -2444,6 +2444,23 @@ body.page-broker .hero{display:none}
   <p class="copyright">© 2026 VALID VX. جميع الحقوق محفوظة.</p>
 </div></footer>
 
+
+<dialog class="vx-promo-dialog" id="versus-promo-dialog" aria-labelledby="versus-promo-title" aria-describedby="versus-promo-description">
+  <div class="vx-promo-card">
+    <button class="vx-promo-close" type="button" aria-label="إغلاق الإعلان" data-promo-close>×</button>
+    <span class="vx-promo-kicker">عرض لدى شريك VALID VX</span>
+    <div class="vx-promo-brand"><span class="vx-promo-mark" aria-hidden="true">VS</span><span>VERSUS TRADE</span></div>
+    <p class="vx-promo-label">عرض ترويجي لفترة محدودة · تُطبّق الأهلية والشروط</p>
+    <h2 id="versus-promo-title">مكافأة إيداع 100% حتى 500$</h2>
+    <p class="vx-promo-description" id="versus-promo-description">تعرّف على عرض Versus Trade وشروطه الرسمية قبل الإيداع.</p>
+    <div class="vx-promo-actions">
+      <a class="vx-promo-primary" href="https://one.versustrade.link/links/go/75418?pid=163372" target="_blank" rel="sponsored nofollow noopener noreferrer">استكشف العرض عبر VALID VX ↗</a>
+      <a class="vx-promo-terms" href="https://versus.trade/deposit-bonus-100/" target="_blank" rel="noopener noreferrer">اقرأ الشروط الرسمية</a>
+    </div>
+    <p class="vx-promo-disclaimer">المكافأة غير قابلة للسحب، حدها الإجمالي 500$ وتنتهي بعد 60 يومًا بحسب صفحة الحملة. قد يلزم الاشتراك، والتوافر والأهلية حسب البلد. التداول عالي المخاطر؛ لا تودع لمجرد الحصول على مكافأة.</p>
+  </div>
+</dialog>
+
 <script type="module">
 /* ============================================================
    JS core: nav scroll, burger, reveal observer, counters
@@ -2643,6 +2660,14 @@ const ENGLISH = {
 };
 
 Object.assign(ENGLISH, {
+  'إغلاق الإعلان':'Close offer',
+  'عرض لدى شريك VALID VX':'An offer from a VALID VX partner',
+  'عرض ترويجي لفترة محدودة · تُطبّق الأهلية والشروط':'Limited-time promotion · eligibility and terms apply',
+  'مكافأة إيداع 100% حتى 500$':'100% deposit bonus up to $500',
+  'تعرّف على عرض Versus Trade وشروطه الرسمية قبل الإيداع.':'Explore the Versus Trade offer and its official terms before depositing.',
+  'استكشف العرض عبر VALID VX ↗':'Explore the offer via VALID VX ↗',
+  'اقرأ الشروط الرسمية':'Read official terms',
+  'المكافأة غير قابلة للسحب، حدها الإجمالي 500$ وتنتهي بعد 60 يومًا بحسب صفحة الحملة. قد يلزم الاشتراك، والتوافر والأهلية حسب البلد. التداول عالي المخاطر؛ لا تودع لمجرد الحصول على مكافأة.':'The bonus is non-withdrawable, capped at $500 total and expires after 60 days, according to the campaign page. Opt-in may be required; availability and eligibility vary by country. Trading is high risk; do not deposit solely to obtain a bonus.',
   'الشريك الأول · عرض ترويجي':'Featured first · Current promotion',
   'مكافأة إيداع 100% حتى 500$':'100% deposit bonus up to $500',
   'حد أقصى إجمالي وفق الحملة الرسمية. المكافأة غير قابلة للسحب وتنتهي بعد 60 يومًا؛ يشترط الانضمام وتطبق الأهلية والشروط.':'Maximum total under the official campaign. The bonus is non-withdrawable and expires after 60 days; opt-in, eligibility and terms apply.',
@@ -2844,6 +2869,34 @@ document.querySelectorAll('[data-language-toggle]').forEach(button=>button.addEv
   if(button.closest('.mobile-menu')) closeMobileMenu();
 }));
 setLanguage(currentLanguage);
+
+/* One-time, dismissible partner offer for first-time homepage visitors. */
+const versusPromoDialog = document.getElementById('versus-promo-dialog');
+if (versusPromoDialog) {
+  const promoSeenKey = 'validvx-versus-promo-dismissed-v1';
+  const isHomePromoRoute = () => {
+    const key = (location.hash || '').replace(/^#\/?/, '').trim();
+    return !key || key === 'home';
+  };
+  const closePromo = () => {
+    if (versusPromoDialog.open) versusPromoDialog.close();
+  };
+  versusPromoDialog.querySelector('[data-promo-close]')?.addEventListener('click', closePromo);
+  versusPromoDialog.addEventListener('click', event => {
+    if (event.target === versusPromoDialog) closePromo();
+  });
+  versusPromoDialog.addEventListener('close', () => {
+    try { localStorage.setItem(promoSeenKey, '1'); } catch {}
+  });
+  versusPromoDialog.querySelectorAll('a').forEach(link => link.addEventListener('click', closePromo));
+  setTimeout(() => {
+    let alreadySeen = false;
+    try { alreadySeen = localStorage.getItem(promoSeenKey) === '1'; } catch {}
+    if (!alreadySeen && isHomePromoRoute() && !versusPromoDialog.open) {
+      try { versusPromoDialog.showModal(); } catch {}
+    }
+  }, 1400);
+}
 
 /* --- Navbar background on scroll --- */
 const navbar = document.getElementById('navbar');
