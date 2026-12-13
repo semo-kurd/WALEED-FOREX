@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T19:27:53.422928+00:00",
+  "updated_at": "2026-12-13T08:27:36.665763+00:00",
   "source": "Google News RSS",
   "translation": "MyMemory (automated, when available)",
   "items": [
@@ -18,11 +18,25 @@
       "published_at": "Mon, 07 Dec 2026 12:55:15 GMT"
     },
     {
+      "title_ar": "الأسواق اليوم | ارتفاع أسعار الذهب وتراجع النفط والدولار - العربي الجديد",
+      "title_en": "Markets Today | Gold Prices Rise, Oil and Dollar Decline - Al-Araby Al-Jadeed",
+      "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxPZ1ZIRTdxdUFWNDc0WDhMOUpkVzktZUtiemY2blhJLXJiazR4OHhhd0FxZmhleXpqcUFCV0dYZk1OMGtSdm9yV2ZvREZOWV9HZy16MWczN044dkpHUWlYcEdQNGJxdXZwQ09SdkhjTUNXRWlTbDRiQkFEZ2F0TDdRNk56Q3Jva3NGTklvUUJfUnpmeE1zRG10LVJnTFQ0V3VIdnJqT01WRmVNUHpLUkFIUjg5UFJFVXNQYndkVFJLOTRKcEdfRlBISTdKc3VNN2RjdlhyZmtjYzJPNEpMVWFQMnM3ZVU4SEhSM0lEVlczSE9tNHJyMG9yZkJoR3FCWDU3eFItc0kySEwxY1p4WlZOUGVXSENiSTZBeUlCeXNLaDgwY2UxdDZZam95SEQ3WFBFNGJ6cTc0WGlRWnMzd21SRG9HQTh2bUZaN04wQWRpd3h2MTQ3aFN1Mk5wWGJ4RThpNko4NjIySXppcml6WVY0TzdvSEVwU243WVVleWd2MU5QdjRiUWVBLTF1aFJfakxNMVBfQjRpUlRxX1AwN3VvUHdlMWFmdHk2Q0szclZ1cktHQ1lsaF9yRG9vdUlwRUpyemFGVjR6TEhvNFHSAdADQVVfeXFMUG10SFc1enVrcTZLdWlwZEFpTy1hY1piRF9tY1JCdUphTldnTHZQMXNmX3Q5OXpKZzczNms2OFdDaDR2TlRyTTV6WEoyUGtyaEtsdWtEOFNIUDdUbzVndHViUzBBN3JzdWdzcnJZS1FSUEZIZGlMQkRuU3B0UDlqSFNtV09zOERKUFBnM3BzOUw5ZHpOVjNrZ01aRkVUNEZseFY0RHp4c0NhQmdDazVxX0dncC01OUswQmVWalVCeGpES0traFhRQWo3MHpKc1NlWm1YVjFZdjVtU094QXVJOGJYWjlHVWVHa2ZnQmlWYndobmFKb28xSTh6c251Y050dUhxQlk1eUdRaUtvNVJWMjYzcm9SM2FjOEJlV3N4TXdHV2FtNndlYzEwR1J3MWNFa1BvVkJTdDZHbmdLMFdKRUpLVW5xYTlnTXBUbGExVG05RXpzZ1hlVjhyRy02NFVjektTTFBfVEt6VDZBaXVSQmRqQjg4am81TEFlMG9mdm9uUjJKTFBtbjJ0OGtlZlBNWVlXWmJtbEtLSUMtbHBoci1JSDA2enlGYjNtaC1LUFR1eFBjRHAzTkxwTG9vVjhySF9zbWI2UUxWWktuQl9uRF8?oc=5",
+      "source": "العربي الجديد",
+      "published_at": "Mon, 23 Nov 2026 08:00:00 GMT"
+    },
+    {
       "title_ar": "النفط يواصل خسائره والذهب يرتفع - عرب 48",
       "title_en": "Oil continues to decline, while gold rises - Arab48",
       "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxQOEJoSkI2bkp3cUxYZzNkb3JlZ2dOdjFWRl9vVlc2SzVQUTFxNmxfcTk4dXp3djVERUV4cDVxaGRFNGNmRjVkTjFEbDgwRFdadXdzWVRvd2FMWkhneXlTM1BHazc4RV9GVnJHcGFrcnRnYk5HdmlsbFJObUdNMVlRWTdoamhpdXZkN0xkc3hCczVQWlRUci1aWTRTcXRYeVFTYkRWS0hncERVUy1ETEQxTmdwNXRPUVVhNTBmbzFBYURWLXRnX2l6b1hhT0NQSzNGMzFiTHNhd2czME5nUkRPbV9CaDhWekRDX215dGJKOW9fLTlGTXlPT1lyZ0J0WlQ3VHc4dm1FUWYyclZMMXR2c2NqUXNvNEFkWVZuUE1pamZmMjdZUnMtS3g1SHQwTC1sRjM0dEJGWk9YRWdtOGRrRFR6LUF0ZTYzVWpidklxX1NsREhQSWRrdGRnN0s2T2VmUTFsU3lMdXEwZWtabElUaGpZNE80U0I2V05VWmItdkt4dFVpQkhOYlA4c3pLZGNzdU15eHJGSHlCVVZBR1QyWWs2cC1FaXdnZ3E5eHlhckF2QnZ2TzlDOG5OWdIBwANBVV95cUxPVDQ5MldWNldGNHJpdk56RWhmdHljM1FGdXdHbTRnbjg5NUU3MUUtaDVCbTVsM0J5WC1DdGhwV1hmS2h4bmVuNE9Nc3kyZlFEOVdWRUdhMWRHT1pPUG5PNWNhMVZQaWhPR2JxbjlnRjJYUzdOVjNjYmEzSlNSRkJ0X1dXWkEzTjZSVDJQVmRXZzNsT2c2eXRnSGx0dnZNcVQzU3dYblY4dUJFa2l1SzRPVVNHUEZ0SjlydllkM3JUSlZxMklWNTZDaHktWlVDeFpGQWhKemhuN3pvRkQ5a3QwZUdpamFlQUxjRmFpTkhkcGU4WkQtS3dBaTZjdmQ2Uko3Q0dGbVJicjVTNWtJcGNQREhENXhhZlViV0dYYTYwbm9QOTViNDNzaVVNb19ZTGw1WFdHaGtWTXBrbUxNMlFqWFpabWpMYUFsUFZIaDRock1LN1hfM3RQR1llTHRuenBnZWhDeVV3RF9zUlV4Wnl5dU1sR0ZkUzh3UG96MW84Q0I3cUdJa3RZbWt6MGdBc0hfaVY3LWRwYmFrSzhaOUFUcXJBZExZc2hPa1J0Z0M4ODE1azVUWFZ3N0UwWkhtbHBR?oc=5",
       "source": "عرب 48",
       "published_at": "Mon, 23 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title_ar": "تشدد الفائدة الأميركية يضغط على الذهب والنفط ويدعم الدولار - Kurdistan24",
+      "title_en": "U.S. interest rate hikes put pressure on gold and oil and support the dollar - Kurdistan24",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1POVVkSUU4UEpfdWFsT1AwUy1QZG05dnByaGtmRjEzTW5vVVIwdFdRcnUxVEsxMHBNSlhRYXQwal9abmdKTlNkSEg4a3RDT21UNWdMdTdn?oc=5",
+      "source": "Kurdistan24",
+      "published_at": "Thu, 10 Dec 2026 20:11:00 GMT"
     },
     {
       "title_ar": "الأسواق اليوم| استقرار النفط وارتفاع الذهب والدولار عند ذروة 19 شهرا - العربي الجديد",
@@ -39,25 +53,11 @@
       "published_at": "Mon, 30 Nov 2026 10:18:27 GMT"
     },
     {
-      "title_ar": "الأسواق اليوم | ارتفاع أسعار الذهب وتراجع النفط والدولار - العربي الجديد",
-      "title_en": "Markets Today | Gold Prices Rise, Oil and Dollar Decline - Al-Araby Al-Jadeed",
-      "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxPZ1ZIRTdxdUFWNDc0WDhMOUpkVzktZUtiemY2blhJLXJiazR4OHhhd0FxZmhleXpqcUFCV0dYZk1OMGtSdm9yV2ZvREZOWV9HZy16MWczN044dkpHUWlYcEdQNGJxdXZwQ09SdkhjTUNXRWlTbDRiQkFEZ2F0TDdRNk56Q3Jva3NGTklvUUJfUnpmeE1zRG10LVJnTFQ0V3VIdnJqT01WRmVNUHpLUkFIUjg5UFJFVXNQYndkVFJLOTRKcEdfRlBISTdKc3VNN2RjdlhyZmtjYzJPNEpMVWFQMnM3ZVU4SEhSM0lEVlczSE9tNHJyMG9yZkJoR3FCWDU3eFItc0kySEwxY1p4WlZOUGVXSENiSTZBeUlCeXNLaDgwY2UxdDZZam95SEQ3WFBFNGJ6cTc0WGlRWnMzd21SRG9HQTh2bUZaN04wQWRpd3h2MTQ3aFN1Mk5wWGJ4RThpNko4NjIySXppcml6WVY0TzdvSEVwU243WVVleWd2MU5QdjRiUWVBLTF1aFJfakxNMVBfQjRpUlRxX1AwN3VvUHdlMWFmdHk2Q0szclZ1cktHQ1lsaF9yRG9vdUlwRUpyemFGVjR6TEhvNFHSAdADQVVfeXFMUG10SFc1enVrcTZLdWlwZEFpTy1hY1piRF9tY1JCdUphTldnTHZQMXNmX3Q5OXpKZzczNms2OFdDaDR2TlRyTTV6WEoyUGtyaEtsdWtEOFNIUDdUbzVndHViUzBBN3JzdWdzcnJZS1FSUEZIZGlMQkRuU3B0UDlqSFNtV09zOERKUFBnM3BzOUw5ZHpOVjNrZ01aRkVUNEZseFY0RHp4c0NhQmdDazVxX0dncC01OUswQmVWalVCeGpES0traFhRQWo3MHpKc1NlWm1YVjFZdjVtU094QXVJOGJYWjlHVWVHa2ZnQmlWYndobmFKb28xSTh6c251Y050dUhxQlk1eUdRaUtvNVJWMjYzcm9SM2FjOEJlV3N4TXdHV2FtNndlYzEwR1J3MWNFa1BvVkJTdDZHbmdLMFdKRUpLVW5xYTlnTXBUbGExVG05RXpzZ1hlVjhyRy02NFVjektTTFBfVEt6VDZBaXVSQmRqQjg4am81TEFlMG9mdm9uUjJKTFBtbjJ0OGtlZlBNWVlXWmJtbEtLSUMtbHBoci1JSDA2enlGYjNtaC1LUFR1eFBjRHAzTkxwTG9vVjhySF9zbWI2UUxWWktuQl9uRF8?oc=5",
-      "source": "العربي الجديد",
-      "published_at": "Mon, 23 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title_ar": "تشدد الفائدة الأميركية يضغط على الذهب والنفط ويدعم الدولار - Kurdistan24",
-      "title_en": "U.S. interest rate hikes put pressure on gold and oil and support the dollar - Kurdistan24",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1POVVkSUU4UEpfdWFsT1AwUy1QZG05dnByaGtmRjEzTW5vVVIwdFdRcnUxVEsxMHBNSlhRYXQwal9abmdKTlNkSEg4a3RDT21UNWdMdTdn?oc=5",
-      "source": "Kurdistan24",
-      "published_at": "Thu, 10 Dec 2026 20:11:00 GMT"
-    },
-    {
-      "title_ar": "تراجع أسعار الذهب والنفط عالمياً وسط هيمنة الدولار ووفرة الإمدادات الأمريكية - جريدة القدس",
-      "title_en": "Global gold and oil prices decline amid dollar dominance and abundant U.S. supplies - Al-Quds Newspaper",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nZy1qbWRKSWk4eDRSdWt0eFlMZDRxMkhPNFRUTmlQM25nSnNPb0QtTkxtU0taV1Z0eG5CdXQxRDZvbzZIaTY3U21xZzVjUlFPQXV1NGtFc3gzMjBUWklwaHJyYmVCWml6cGtMTkpGN19aQ2NLWU1R?oc=5",
-      "source": "جريدة القدس",
-      "published_at": "Fri, 04 Dec 2026 09:31:07 GMT"
+      "title_ar": "ماذا تخبرنا أسعار النفط والذهب عن مسار الأزمات والكوارث؟ - Al Akhbar",
+      "title_en": "What do oil and gold prices tell us about the trajectory of crises and disasters? - Al Akhbar",
+      "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxOcGVzT2MtUU5nVkh5dVhNZTVMemN1dm9uMWlYM0U1TG4tdnRBdFB4REVhZWN1WWg5NmQ0UENBM01DcTZpejdFMEZVaGtEa3ZabGx3ME1JNzNSVW80WjY0QlBYZWIzdzFEbEM1WHRobERtc3FMNDhMTmh3aUU3X3g1Z3g2QnBzMnduWE1UTDBmcHBrc1NyemhxSjViUUNjb3FHUXhKYXhRYTlBV2VFX0gyaDhxMEtEU3ZQcHhFcExjRmsxZlh3MVM4TTR5ZzItU1FUbUVzUjV4c3NUSDRYQlRkbnZDNDg0UWVBX3hOUWZQN0JmMldRNHZhMFV0UWhPTmQ0REE0WXBZemZoVGJCRGxDM05uaHg0TmpqSnFZMWFIYzFKeElVaHJGTkVNbjFITGVRbFdzVGZaT0FFMVplTjJUQ3B4dV9ONlZXbVlKb204cGQ2LVphOVg4M09jcG1fVGxBdk1JWFlTVG15anBsZVNLelhDUGh2ZHNudGRkZ0FQeUVHNXNCN2toVmM3dGoyMGtWUmcwM0VLSmd3XzZPdE9VeTZmTWg3SjBNWmlhRmxlQk1tSjRxclhVY083cHZQcjBLckZsSjFDaDVvaUxPanJUaVBHbDUxb3Nod1E?oc=5",
+      "source": "Al Akhbar",
+      "published_at": "Tue, 27 Oct 2026 07:00:00 GMT"
     }
   ]
 }
