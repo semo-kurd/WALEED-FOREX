@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T17:49:40.279771+00:00",
+  "updated_at": "2026-12-18T21:49:10.586832+00:00",
   "source": "Google News RSS",
   "translation": "MyMemory (automated, when available)",
   "items": [
@@ -32,13 +32,6 @@
       "published_at": "Sat, 05 Dec 2026 08:00:00 GMT"
     },
     {
-      "title_ar": "تعافٍ في أسعار النفط وتراجع للذهب مع استمرار صعود الدولار في الأسواق العالمية - جريدة القدس",
-      "title_en": "Oil prices recover and gold prices decline as the dollar continues to rise in global markets - Al-Quds Newspaper",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9CclYwV1ZLSVA2RThjTGRnZmQzNjduUTJ6NFZLamNnNjlaZTV6OTM1Uk03a3cxZEdVRmFfeWZlMHI0Z0t2WGhnWWtMQXl3RjNSU1R6VVU4RjF6WkwzQzA5bEQyMWhFenp2cjczV2RUcnhNclM3RXBvUUx2Yw?oc=5",
-      "source": "جريدة القدس",
-      "published_at": "Mon, 14 Dec 2026 08:00:12 GMT"
-    },
-    {
       "title_ar": "الذهب عند أدنى مستوى في 14 شهرا والنفط يرتفع مع تصاعد مخاطر هرمز - الجزيرة نت",
       "title_en": "Gold at a 14-month low and oil prices rise as risks in the Strait of Hormuz escalate - Al Jazeera",
       "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNd2ZsejBjSUhKT09YUEpCRjlfZkxmLVg4ak5QUFpCQko2SFMxUmJDWEdPRjVrV2ZYXzRScGhwN092TzhPalB3TU5LbWFZVVBDRHZjbThidFBmdGItVXJFdHRuY2ptbFlabTZxRTlNMVBkdE9obEN4ZFFoZjhfT2VpVlJuM1BiMC1YTVRiTko3eXEwYUFnU2ZIRGVUQUxTNkN5bVp0UlE0YUdqWlBiX3pGYndUQzdObi16N3RWZ182ZVBVN2tYWmxLRU5vN1g0Q2ZCb3VrMkQyanhIc1FGR1VMX1Y4ZTZ1SG0zX1puVWE3WXhiVENzSy0xVk9zbTBIVDZNM1RpYVpSLXU4WVNLRDM1NjdVeW1WeDRDNEo2WEFScERPaUdGSV9YYUc4akhjT25YV2VGRWFmSHp4cHlONUp4blM5dEJrdGExVTZTVnBaRQ?oc=5",
@@ -58,6 +51,13 @@
       "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNU2U4UFFxZjh1MENYZGY5TDVmaUNqTnBKVm5pYnFxOVZYd010UTRYRm1tS1pGYy1kY0ZGcjF6WEFsLVBGbEEtODRNLXZ4RXQtTHNBenBpdjdKc0xiRkpZOGVnbkxLOVg0VnRrLXIzakZqeGpnbGNDVDlGTml6OEVOempKZlBBOGlBQ29QSW5mQmZPREhad2tOVm9hcVVib3hrOUk3S1I1WnhJUW5TUGY0Mi01ZW9OMlU1SEhWT25PQmhLbm9MRDBOVE1lOWlaeHc4RHlOVXFHOTJjSVJxT2Y3bmlnOWdia25mdEsxTmZSVF95TldrbkptTnhybjd6OFBsR3NkLVJKNW9JWmFqVTVBUFd3dzdGMVEzRkFuNXZsQkF4UEtmTUt3dy0tcl8weTg0V29RVldLeEVySjhXZUhUT0lPMURkdw?oc=5",
       "source": "aleqtsad.org",
       "published_at": "Mon, 30 Nov 2026 10:05:47 GMT"
+    },
+    {
+      "title_ar": "تراجع أسعار الذهب والنفط عالمياً وسط هيمنة الدولار ووفرة الإمدادات الأمريكية - جريدة القدس",
+      "title_en": "Global gold and oil prices decline amid dollar dominance and abundant U.S. supplies - Al-Quds Newspaper",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nZy1qbWRKSWk4eDRSdWt0eFlMZDRxMkhPNFRUTmlQM25nSnNPb0QtTkxtU0taV1Z0eG5CdXQxRDZvbzZIaTY3U21xZzVjUlFPQXV1NGtFc3gzMjBUWklwaHJyYmVCWml6cGtMTkpGN19aQ2NLWU1R?oc=5",
+      "source": "جريدة القدس",
+      "published_at": "Fri, 04 Dec 2026 08:00:00 GMT"
     }
   ]
 }
