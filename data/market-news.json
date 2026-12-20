@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:17:21.500876+00:00",
+  "updated_at": "2026-12-20T18:44:47.960113+00:00",
   "source": "Google News RSS",
   "translation": "MyMemory (automated, when available)",
   "items": [
@@ -46,18 +46,18 @@
       "published_at": "Wed, 09 Dec 2026 09:50:24 GMT"
     },
     {
-      "title_ar": "تراجع الذهب والبيتكوين والنفط وسط قلق الأسواق العالمية - annahar.com",
-      "title_en": "Gold, Bitcoin and Oil Decline Amid Global Market Concerns - annahar.com",
-      "link": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxOV1JUa3lIaEQ2R3NWNjA5WEExUU9MbUt4S05uWFdaMkxKWlZZTnZ3R0VOdE85UTlyS1B1V0FJRmdtWW03STRaTzktanhBNzlQY0thYlEtcU1IazBkREtoUVVncklkN21abklwMnlFb1ZXTXVMMWJUOUVLYmZrRDRUak9kOGJKU1JocnJKUlk1TTQzZkxFMGxWc2hETGJfbXd5Vmo0MzJsQXg1VHdKb2RiWXF1QTNudVB4djdYRzhLbU1pVjdfQkdjMmxlSWRmQW91Y2Q5SmRUMlNhbEpIeGllVy01VWJCWXl2b1BCa3lDdkVWdzQyRGR1eW92V0Fza0pWOEVMMVBqV1ZOeHBMVUltVXd1bWRmVGFVTEEtbzdHN1ByMFdqVFhFUlVCOGU3bmlJb3BwbEpsem1HaTdNdC11N2JpRW5lZFBTNjlvX1RoMTFmTmVjaEtLRjAxakR6bmszLXgyYjN5d2lDUzNzR09WS2R0X1dFbTFQN2Nsc2FSSTdvVEhJXzI0OXJuSzJzODRyd1dFeTBfZkIyTkx3azNmZ0RuSGY5VThwSHp0N25JdzhlNE1OeHZSTWxMUUJybEp6M2pqR3Z6Z0d1Zml4T0Fya0tTNnhKemQ1cnpVRU9FWjNKa2s?oc=5",
-      "source": "annahar.com",
-      "published_at": "Sat, 21 Nov 2026 08:00:00 GMT"
-    },
-    {
       "title_ar": "ماذا تخبرنا أسعار النفط والذهب عن مسار الأزمات والكوارث؟ - Al-akhbar",
       "title_en": "What do oil and gold prices tell us about the trajectory of crises and disasters? - Al-Akhbar",
       "link": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxOcGVzT2MtUU5nVkh5dVhNZTVMemN1dm9uMWlYM0U1TG4tdnRBdFB4REVhZWN1WWg5NmQ0UENBM01DcTZpejdFMEZVaGtEa3ZabGx3ME1JNzNSVW80WjY0QlBYZWIzdzFEbEM1WHRobERtc3FMNDhMTmh3aUU3X3g1Z3g2QnBzMnduWE1UTDBmcHBrc1NyemhxSjViUUNjb3FHUXhKYXhRYTlBV2VFX0gyaDhxMEtEU3ZQcHhFcExjRmsxZlh3MVM4TTR5ZzItU1FUbUVzUjV4c3NUSDRYQlRkbnZDNDg0UWVBX3hOUWZQN0JmMldRNHZhMFV0UWhPTmQ0REE0WXBZemZoVGJCRGxDM05uaHg0TmpqSnFZMWFIYzFKeElVaHJGTkVNbjFITGVRbFdzVGZaT0FFMVplTjJUQ3B4dV9ONlZXbVlKb204cGQ2LVphOVg4M09jcG1fVGxBdk1JWFlTVG15anBsZVNLelhDUGh2ZHNudGRkZ0FQeUVHNXNCN2toVmM3dGoyMGtWUmcwM0VLSmd3XzZPdE9VeTZmTWg3SjBNWmlhRmxlQk1tSjRxclhVY083cHZQcjBLckZsSjFDaDVvaUxPanJUaVBHbDUxb3Nod1E?oc=5",
       "source": "Al-akhbar",
       "published_at": "Tue, 27 Oct 2026 07:00:00 GMT"
+    },
+    {
+      "title_ar": "الأسواق اليوم | النفط والذهب يتراجعان والدولار نحو سادس مكسب أسبوعي - العربي الجديد",
+      "title_en": "Markets Today | Oil and Gold Decline, Dollar Heads for Sixth Weekly Gain - Al-Araby Al-Jadeed",
+      "link": "https://news.google.com/rss/articles/CBMikARBVV95cUxNLTJXQXdmaTBYSXZ4WnduTDhvQV9HaW9WZ2lZeE9CT1NjR0F0emVkWTdIVUhLd3pxX0d4YV9TeGtoMXp0Zi1nN2dZWmJoN1dwT2Z6bm52ckZzSUNOalprMjVEQVlCTTQzNkphSUNWX3ZYQjZfSVVTUTUxdG0wekFvdHRNekpqaVBMSkpweDhSdlVjVzNleksyOENqMjVPRUswRlhYYWlhV2RpOE9hb3F3anBlejhWRVE3VmhjT0NkbDM4VVVDS2dPMGYzLTFTNng4dFQ2WHItMEY3eHBaNUtoRmtXZWJoU0tickJBOWFmM05aZWwwUDNxZjVRckpMVjBTdndDSTlEYXN5TDZyWE5neVlBTjh2dWZJLUpNRUF6VnhhVE9FU3BxSU9RbTBmdWt5eUlMeWtwQjNBYUJJWGhkSndzcmp3ZjhNWHBNV05lY1VNZW9QUkJEc2JpZlZ3UEJrQklJcEhkYXFBM0lKWmIyWXBpeVRNTHNwZmp4dC1nSVpZZXZEOU5JX2Qtb2I5Rm5XaWRKMlpvb3dpbGxHb2diRVFJNm8xSHlkbi1XZ1ZwSGdicHFKcTFLZkp5N3ZZQUFPUlRrcUdLWHJla2M1aHh1dkhGd215V1NBU2ZUVER5Rm9iMDM5TTVXclNwUzBra2w1WDU0MjBwdVBFZUFTbFh3RHV0aVk1OW9HeU40bDVKdWI?oc=5",
+      "source": "العربي الجديد",
+      "published_at": "Fri, 04 Dec 2026 08:00:00 GMT"
     }
   ]
 }
