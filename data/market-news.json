@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T05:37:19.823279+00:00",
+  "updated_at": "2026-12-25T13:29:02.328741+00:00",
   "source": "Google News RSS",
   "translation": "MyMemory (automated, when available)",
   "items": [
@@ -32,11 +32,18 @@
       "published_at": "Sat, 19 Dec 2026 14:23:42 GMT"
     },
     {
-      "title_ar": "الذهب عند أدنى مستوى في 14 شهرا والنفط يرتفع مع تصاعد مخاطر هرمز - الجزيرة نت",
-      "title_en": "Gold at a 14-month low and oil prices rise as risks in the Strait of Hormuz escalate - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNd2ZsejBjSUhKT09YUEpCRjlfZkxmLVg4ak5QUFpCQko2SFMxUmJDWEdPRjVrV2ZYXzRScGhwN092TzhPalB3TU5LbWFZVVBDRHZjbThidFBmdGItVXJFdHRuY2ptbFlabTZxRTlNMVBkdE9obEN4ZFFoZjhfT2VpVlJuM1BiMC1YTVRiTko3eXEwYUFnU2ZIRGVUQUxTNkN5bVp0UlE0YUdqWlBiX3pGYndUQzdObi16N3RWZ182ZVBVN2tYWmxLRU5vN1g0Q2ZCb3VrMkQyanhIc1FGR1VMX1Y4ZTZ1SG0zX1puVWE3WXhiVENzSy0xVk9zbTBIVDZNM1RpYVpSLXU4WVNLRDM1NjdVeW1WeDRDNEo2WEFScERPaUdGSV9YYUc4akhjT25YV2VGRWFmSHp4cHlONUp4blM5dEJrdGExVTZTVnBaRQ?oc=5",
-      "source": "الجزيرة نت",
-      "published_at": "Fri, 20 Nov 2026 08:00:00 GMT"
+      "title_ar": "تحديثات أسعار النفط والذهب والعملات في الأسواق العالمية اليوم - annahar.com",
+      "title_en": "Today's updates on oil, gold, and currency prices in global markets - annahar.com",
+      "link": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxQTmFQWGtaaGRHcEd3YnQwandvemNFdll5d0FMeWdUb0REZVdVOVBZR0RkTEczNHp4ZnJ5RXNPT05vU2dtSXpncnRvYng4NUtLN0JjamE5SjVVaHhsbzZxeXViSThjYVgzbjFRTHgtRS1FcmhjdnBJcWhpaXVjRjNLQ20xWldKLUU1clhzbDdCMzNwUW82anVNQzlQUnEzbDVLV1lXSGVNeHlqdDVyVjE5WmV6THNaZ0c2LWlwRDgtdzV6TXNyNDJJZlVJM1lrOEo2SllDWWlYdmd2Z2hVRUd2VEg0WFVRNUo5VFB1a0RzeTQ4dVUzLXBITXlVMU1SYkJYcEdhVzVjdjAtNUdzMTV2MGlnX1o2aTFIbW5lLUhjMV9YeXVEN2l5ZmFydFhDMnpYdkNRN2Y2WktTbFhVTHp1MUpxVXFDRjFBYV9OQ3pOeXMtYkZDQ0JPS1RGS0hyaTVMVW9ZWklZUXpPeDFmUDBiOXhNUlJIamtzSFVfeUhCdTU0b3lnWm9YQTM2UzZPY2N3YTNRc0Z3NGNsR0Q0QnpFbUpjM0h4enBYRHNEUmxBRVVKZUR3cVZMRG1LNWZ5ZUtsS00yYVpUQnNXeTRDNnBCZGRuNXFLYjA5c1QzQWFySTVxWVZYam9yQjc2WWpKVTgxWFVBVjJEeHFza1JNb0ZaalkzdENBTGZlMGNOU3RDYnd4NmdWdmpUNUprT3Itd3JiSUVUb1VMT0d4QTV0WjVNUExNR1ZZTjhyNTR6NzhBNzNKXzhsMmZOb1RyX2MyY1M3MC1tV2Nn?oc=5",
+      "source": "annahar.com",
+      "published_at": "Mon, 14 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title_ar": "الأسواق اليوم | صعود النفط وتراجع الذهب وسط توقعات رفع الفائدة الأميركية - العربي الجديد",
+      "title_en": "Markets Today | Oil Rises and Gold Falls Amid Expectations of U.S. Interest Rate Hikes - Al-Araby Al-Jadeed",
+      "link": "https://news.google.com/rss/articles/CBMi6ANBVV95cUxNNk1JY1RxZE83MEhoTC0xelJUYl9KNm5xbGdUc0Rzci1aWjRNeXlBZHNpWnF3M0tVQ3V2d0stNkhSN0kxRzlmcEpwRFhoN19lbTJ6S0dUaXNxLTAzWWM5RTBhOVNfdEhGNjNCREo5b0plbURSM0FIRUh2WmM2WkhRemRzR0R0aVlzc044RWh3YmVTYUpabGxCLVRuYU5pcXNYUXI5YndVbGRNOHh6eXFOaEdlWmtRcXhnQ2FpZnY2THFiU2R6Vy10STFxaC00YWw2WnNxWUZqbVJ0LWRzQXVFc3VjU1J1YUxjMWZFTGlFVl9PbVNsYjg2VVNmWDRkWVUtdFBHY2pZSThXemgwb28xNE82OFBYVWRpVk0yNTZLNXFfSGt5Q2ZFX2Y4ZnRBNUpSa2ZnOEMwd2xsVGlVSGRHTkxvZ2QzbmdjSklFVFFhbUZjNnlSeWtnTXg5YWdXVVltdkVfV2FHNWlBSjd4cnBWNm1mVG1TR2Z4NE5oZUxjM2RySUlHQmhNODNJSTBZbGpUTFBlVTVIemdtS0xGMWRmQkluZkVvZE1UbEVCazhWdUlzaVhwQTNqZWxTLVI4T1RWRVRDVTg5a2lyazZGUlJRbV9JZ1dGVjFJdTgxSFpTMjRyQnRpMGZ3cw?oc=5",
+      "source": "العربي الجديد",
+      "published_at": "Wed, 16 Dec 2026 07:35:45 GMT"
     },
     {
       "title_ar": "الأسواق اليوم | تراجع الذهب واستقرار النفط وسط ترقب بيانات أميركية - العربي الجديد",
@@ -46,18 +53,11 @@
       "published_at": "Mon, 21 Dec 2026 06:28:40 GMT"
     },
     {
-      "title_ar": "الأسواق اليوم | النفط والذهب يتراجعان والدولار نحو سادس مكسب أسبوعي - العربي الجديد",
-      "title_en": "Today's Markets | Oil and Gold Decline, Dollar Heads for Sixth Weekly Gain - Al-Araby Al-Jadeed",
-      "link": "https://news.google.com/rss/articles/CBMikARBVV95cUxNLTJXQXdmaTBYSXZ4WnduTDhvQV9HaW9WZ2lZeE9CT1NjR0F0emVkWTdIVUhLd3pxX0d4YV9TeGtoMXp0Zi1nN2dZWmJoN1dwT2Z6bm52ckZzSUNOalprMjVEQVlCTTQzNkphSUNWX3ZYQjZfSVVTUTUxdG0wekFvdHRNekpqaVBMSkpweDhSdlVjVzNleksyOENqMjVPRUswRlhYYWlhV2RpOE9hb3F3anBlejhWRVE3VmhjT0NkbDM4VVVDS2dPMGYzLTFTNng4dFQ2WHItMEY3eHBaNUtoRmtXZWJoU0tickJBOWFmM05aZWwwUDNxZjVRckpMVjBTdndDSTlEYXN5TDZyWE5neVlBTjh2dWZJLUpNRUF6VnhhVE9FU3BxSU9RbTBmdWt5eUlMeWtwQjNBYUJJWGhkSndzcmp3ZjhNWHBNV05lY1VNZW9QUkJEc2JpZlZ3UEJrQklJcEhkYXFBM0lKWmIyWXBpeVRNTHNwZmp4dC1nSVpZZXZEOU5JX2Qtb2I5Rm5XaWRKMlpvb3dpbGxHb2diRVFJNm8xSHlkbi1XZ1ZwSGdicHFKcTFLZkp5N3ZZQUFPUlRrcUdLWHJla2M1aHh1dkhGd215V1NBU2ZUVER5Rm9iMDM5TTVXclNwUzBra2w1WDU0MjBwdVBFZUFTbFh3RHV0aVk1OW9HeU40bDVKdWI?oc=5",
-      "source": "العربي الجديد",
-      "published_at": "Fri, 04 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title_ar": "الذهب يرتفع بأكثر من 1 % مع تراجع النفط ومخاوف التضخم - الشرق الأوسط",
-      "title_en": "Gold rises by more than 1% as oil declines and inflation concerns grow - Middle East",
-      "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxOOVhTbThOU21FMmZaSGRkN0NtbDduU2YxRDVUZjVWckRzU3o0VUxyVDJ3ejZ0VVpIYTV0U2hNTzFqS0UyNnRfS3FGUWI2NDR6YjdoMm4wc0pXVjhhR1RBQnlHaThZc1lYRVprVFFUSGpQN19GWk4ydDgxSlViZ1lONFd1UG1uZ19McmpfZEtIWkpKdXhCYmswRW51QWlocUE2eFlaT0d1em5hQWUwWjNrNGZaT1FKYVdSbnVFYjRMbFY3SXVZZENGT24xanZ1YmloU3NGMFFIU1ZVcElVTkdLS0RUQU1lQVdZcXpUVHNxMW95NU9PSmM1bndWRFVHSjNLT3lZeW1GUjVhMVlZWE5wOVNHdWgwVkZqVDRLeEtRWXJFOFF5Szh6aDFlQVF6bG84WVZ2aVRMNVQ2aVRWTFJYRHkyc1ItNG1KOHBMRWhaYlVadnlmekN1a2tBLXhJZU5oN1ZIOVdOSkdKTUJ4M1ZVY0lLM3V2VHNUVERFY2p4bEdNZ25FZXRFa0NoaTdQcWtUdGgwVkFrOEdpMHJObXZ4N1AyRHBOYVJDd2ttclJYWC1ZNTF3dWU4VXJfZFR1c3ZLV3BvWk5QM0p0RDU1Y2xVUUUtV2QxUmM?oc=5",
-      "source": "الشرق الأوسط",
-      "published_at": "Mon, 09 Nov 2026 04:37:05 GMT"
+      "title_ar": "الذهب عند أدنى مستوى في 14 شهرا والنفط يرتفع مع تصاعد مخاطر هرمز - الجزيرة نت",
+      "title_en": "Gold at a 14-month low and oil prices rise as risks in the Strait of Hormuz escalate - Al Jazeera",
+      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNd2ZsejBjSUhKT09YUEpCRjlfZkxmLVg4ak5QUFpCQko2SFMxUmJDWEdPRjVrV2ZYXzRScGhwN092TzhPalB3TU5LbWFZVVBDRHZjbThidFBmdGItVXJFdHRuY2ptbFlabTZxRTlNMVBkdE9obEN4ZFFoZjhfT2VpVlJuM1BiMC1YTVRiTko3eXEwYUFnU2ZIRGVUQUxTNkN5bVp0UlE0YUdqWlBiX3pGYndUQzdObi16N3RWZ182ZVBVN2tYWmxLRU5vN1g0Q2ZCb3VrMkQyanhIc1FGR1VMX1Y4ZTZ1SG0zX1puVWE3WXhiVENzSy0xVk9zbTBIVDZNM1RpYVpSLXU4WVNLRDM1NjdVeW1WeDRDNEo2WEFScERPaUdGSV9YYUc4akhjT25YV2VGRWFmSHp4cHlONUp4blM5dEJrdGExVTZTVnBaRQ?oc=5",
+      "source": "الجزيرة نت",
+      "published_at": "Fri, 20 Nov 2026 08:00:00 GMT"
     }
   ]
 }
