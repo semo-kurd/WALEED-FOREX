@@ -1,8 +1,15 @@
 {
-  "updated_at": "2026-12-26T12:47:42.226683+00:00",
+  "updated_at": "2026-12-26T18:44:06.415937+00:00",
   "source": "Google News RSS",
   "translation": "MyMemory (automated, when available)",
   "items": [
+    {
+      "title_ar": "ماذا حدث في الأسواق العالمية للذهب والدولار والنفط بنهاية الأسبوع؟ - Masrawy",
+      "title_en": "What happened in the global markets for gold, the dollar, and oil at the end of the week? - Masrawy",
+      "link": "https://news.google.com/rss/articles/CBMixgRBVV95cUxONXduanFJdU5SUzJ0WXVXNUNyOWc5aHd1VHJHY05WeDZRdUtGandMeEtqQ2RKbUlYVy1GMm9lbzNKQ0tfaGhfYllud3FpdFpKcWV0U1UtNENIQzBHRk1ZY0xDd2l4eHN5VmtRQlhmQU9CSzYxdDJmaG9yR1NMb25lX2RNY1l3UkpZcHAyUkF5eGR0OTBsc2hBSjh4OXFBZkZOX2lDZUpGWkFCYi13QkRSTlM0eGF3dmRmNENpbHFwVDZMRWt4b0JWXzFfTzBfVGVkZm94T0o4d1BfLTBMOXdraFg4VHBDTFNUeE05N0s5ZzQwQnhicHE5WkJpa2t5RFhoMkR3QmVHaTRuNTZ4c2hMc2ZfRWduMm9XY3lfZVN1WjJvbUJ1UXpjcHIwYnl1MnJuX3lGM05xLUxsMERoZlpQS1ZvT3JsMHVZQWg1c1BoRmc4V1JOUE02SXdfWlpETWNVMmNtRFhOUnZ6eXNVV0lEalNlSFltbUNTekxyWFJnNUhYcnlnZzhmWXViUVFoeHN2QmcxNVNDV0s1ZDNQV3N5c3JtMzZnMExWczNoa3VPUG1RcVV0czB2eGtUaGY2d2U5RDdnVlV4dVVWaWg4UVdkRFB3aTE5MVRvSHU3QzFHQ1ZPcjNsWVc3dG5tYmFYZzVUalJNbUVIVWw3MFhWb0JHMC01NUF5VWo2cVFGSmkwVllWYXVDT0c1ZGE4bjVtRlhYSEM3OWtHazk2cFk2TjJrcEhiNEMyeGR6Y0VWZzN1Zi1BbHVrWWfSAcsEQVVfeXFMT3lCbnBhSFZRN0RuZGZxd19SSk12V0I2cWNEMTV5V1h5TDFXV1pRRHJzREhRSE56amR6bkwyeC14LXpBTGdkVDlhSld5VVg1eFgwTm9sN3lTcVZHeElXNHBpcE5RRE54X1pmYkxJeUVjVVVJUkZ6MkUtRlBTS1BWQk1rZWNqaFlQanFhM2NYeGFHbVE2U0Y4TUl3ZG1iUzVXdGZsSUx6UTRGMC15bklKTElOcXBfMWtzRjlHdF9UVm5oMndzZm9QZy1UMllKUDRzSWtKNDlTTXRZaWU4eVo2bi12alJwVVNhVjBvTEdWNms1VXZ5RzZoYkxqTFF4WF84U05JaW53VWpyQkxjSUdQenlVWFp2dUVsUFVtOHM0MFRvTTJWOUZTWVBISGV0R3VVTWhYbFU5QkxkWVlNOUJIMnlDWXJWb2o4M1FhXy1NbnQ1WEY1aFFjMlpZMjdaMUhhN1RXOWJaV0VvLVg5MktNYVYyX0N5S2lfTHVueERPVU02eEk0a1Z1OTdlV3J6cDU1Rlk5LUc0dEdvTVBHckJ1ODJDNnpSdkg5VWJFeUFsRzFGV0hPNldZb3RmVXZKSUhZMzI1cnlrYnpEaGNnQ0g5aHJGeGN6dXd2YV90Z2tqQnhoNzZUTXdMbkpER0RsekZxZVNSYUJQNzJ6SjZzR3lFaTFEN0V2M0FtS2phaWJWYV90c2Y2YTNieXJLSFFFeFFNRENuTWozWG1Zblg0T2Iwd0k4MDRCcEo4djVIZnMtazFTbDBVeFBNeVpNN28?oc=5",
+      "source": "Masrawy",
+      "published_at": "Sat, 26 Dec 2026 14:17:41 GMT"
+    },
     {
       "title_ar": "الأسواق اليوم| النفط ينخفض والذهب يستقر والدولار قرب أعلى مستوى - العربي الجديد",
       "title_en": "Today's Markets | Oil Prices Decline, Gold Stabilizes, and the Dollar Nears Its Highest Level - Al-Araby Al-Jadeed",
@@ -23,13 +30,6 @@
       "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNU2U4UFFxZjh1MENYZGY5TDVmaUNqTnBKVm5pYnFxOVZYd010UTRYRm1tS1pGYy1kY0ZGcjF6WEFsLVBGbEEtODRNLXZ4RXQtTHNBenBpdjdKc0xiRkpZOGVnbkxLOVg0VnRrLXIzakZqeGpnbGNDVDlGTml6OEVOempKZlBBOGlBQ29QSW5mQmZPREhad2tOVm9hcVVib3hrOUk3S1I1WnhJUW5TUGY0Mi01ZW9OMlU1SEhWT25PQmhLbm9MRDBOVE1lOWlaeHc4RHlOVXFHOTJjSVJxT2Y3bmlnOWdia25mdEsxTmZSVF95TldrbkptTnhybjd6OFBsR3NkLVJKNW9JWmFqVTVBUFd3dzdGMVEzRkFuNXZsQkF4UEtmTUt3dy0tcl8weTg0V29RVldLeEVySjhXZUhUT0lPMURkdw?oc=5",
       "source": "aleqtsad.org",
       "published_at": "Wed, 23 Dec 2026 00:12:32 GMT"
-    },
-    {
-      "title_ar": "صعود النفط والدولار وتراجع الذهب.. كيف أغلقت الأسواق العالمية؟ - Masrawy",
-      "title_en": "Oil and the dollar rise, while gold falls. How did global markets close? - Masrawy",
-      "link": "https://news.google.com/rss/articles/CBMinARBVV95cUxQOHF5UUY3c1h1SUJNeWhvc2JBaEdVVUZWZlNkVEZuakptdVZweWVnUnpPX3pWU05GczdDNEU2eUk4VV9Md1BsellVUkpkWnFCQmxXVVVMcVg1cFNCZVFpRlZwNnFTbXZIRjREX1hpWUxJdUVvUTV2ZVo4Y1ZXZ09MUXVQMEZqT2VPQ25teG5mSW9qdF9iNm1hZXhOaWoxUDY4c2t1QktJbVlDODllNllQby1nRFVPQXVJSUFGaUpuNTJjanVNbVR6cXZZSHk2R1o3alhsTWdvd0dWV2pCeE5XbWFZZXp5VVN5UkFKQlp0dzVFbFF2ZHlwWVRKNnBJUDlzckNOQ1FiM0M1N0pEZHc5NFpnd19rY2dnanVMODdQZmxtei1CMFAwXzBvRkV0a3dNc28xemlhSVE2a0tqUjVKN2RuaTFlbGtMM0N4YW1YdnlWQ2hQSVBETTFDUndhb09tQlB4SDBrWGVPNGNsdmFnQ3Q5SDZVM2pZeE5QSExSUWR6eTNrS2w3ZGZ4RlJXWV9tajFGLVBlc0RaeXBYRlo0T3pUN2xIMkVLREtiUnMtVzBaRzF6ZllybF9sa2wxSHBNVDVCSE51Q0VmLVVsRmEwZUppLUlrT1NsNThxSldTSTdNX3RMWFNGaTlFM05fWkw1dGh3SmdMYTAtdmtQRFFXcktoQkppa1VtOXMzWjdMNkpscEZBNnJNSXgyTkfSAaIEQVVfeXFMUE90Um5wOXNzekxtMUo1dzJfeHBaLVFrNHdpMzZ1WVctci1PbUlJYktzbEQ2dlZwTzdqZDF3SlNheEJLbVBiQkktS05aa2ZfdmEzNDd1OEk5dl9qVWZWaWNUNTBlNTJBcTkwT2puRTQ1MlpYWExSeEJDazVrSzhxUEk4bU9sWmRxNG9JZ2JmV04xUzVKUmdfNEJ5dXJoZE8tLVgxbm5Fd1NnS1NwQWpXYlE4YlFRREZDcVRieU9XNWhJcjdqT0pyQ19halVaVHpMdWFDQXhQaWE5SjJUWDlQMkNjSFFaOHNsRnRvSjhPb0tyTlYxaEpZVmtjQVhWVUVra1BtQktTWWpybktuNURXdTNmQkw2TVVXY29zalBhczFKYVRqbXhlb1Y4a1lyOG11QXJGbUVFeHFQUWVLS1NjUFBScFFaVnlNSHh0SUNUNklGTHVKSEFYdXBpenNQb21Td2lSVkNnOTlCSG1zX1JCQTY5M0ZPVXhMbjRNeUIzbzJud0VIajJsMFNoM21ZdDNhMWxjbkF6el9vVVc5T05ZZ2hsMVdxVVUzMFRyWWZ2N0QyaXJjcldlNzZVMEF2clVITVBFNDVPZ25vcjF0YmhfOU1NRU1lZTl6RkY5cWhVZHpHR3MycmZ2VVdjaE5KdmZiVHZVSlJra2lQckdaalVNVlE3MzV2cnFVYVZxWlA2UkU1SDdSblF0ODdkSktOUnp6Qjl3?oc=5",
-      "source": "Masrawy",
-      "published_at": "Sat, 19 Dec 2026 14:23:42 GMT"
     },
     {
       "title_ar": "تحديثات أسعار النفط والذهب والعملات في الأسواق العالمية اليوم - annahar.com",
