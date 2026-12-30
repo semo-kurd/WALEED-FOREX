@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-30T13:59:26.498071+00:00",
+  "updated_at": "2026-12-30T20:38:46.880506+00:00",
   "source": "Google News RSS",
   "translation": "MyMemory (automated, when available)",
   "items": [
-    {
-      "title_ar": "الأسواق اليوم | صعود الذهب وتراجع النفط في آخر تداولات 2026 - العربي الجديد",
-      "title_en": "Markets Today | Gold Rises and Oil Falls in the Last Trading Session of 2023 - Al-Araby Al-Jadeed",
-      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNZkF4cnh2WmVEQTVweTBhOUxQWGVoN0Jnbm5Qb1dacUpHSjVJemFEblpUUUlLUHJSX1hxWDN3YVNKVnpkSjVNc1hiYmxqQVFKdVM3UE4wMWFlbkRZcmVZa3dLbFIyZmlfRWFaOVBzY2dzV1loXzRFZ25DS0lQeU9wUS02MTVIbGVvdDFxUmVwa29OdWtjaWxyVFY2b3hHOWZ2TDBESE04TUJuSUplbkVDV0xKMTVFTWJaM285d19SN2t4bTZ5Z0laeV9FNEpRMWNOc0I0bkZhcDJHZk1KOXptSnhMbVNuQXE0Y20zUHduaU9ibWFNN3NLZF90Q1A0QTlpTkZabWVHdWpwTTFnMnpUeDRaM3RranlPYjRrcDFGMXVwX0NVSkVDZ1NpT1cyamwtTnlMejF4RUJ4VnRyRmwwX2VyS0ZaRHNSVDU0MW9rZ3dGUllvS2NWRzd1OGh0R1QyNjYwcFZqaFhmZDREYkR2NWFkYkFJbkZBVXhDTUtGT21BLTUzZXpBci1Vb2RKLU5sdGp1QVQ2NnRma2ZhUlp4U3lVNXRZNkpjdWFiYnNrLUtfbGpFYkxyYVVHQQ?oc=5",
-      "source": "العربي الجديد",
-      "published_at": "Wed, 30 Dec 2026 08:51:00 GMT"
-    },
     {
       "title_ar": "الاقتصاد العالمي 2026: عام الصدمات الكبرى في أسواق الذهب والنفط واقتصادات الخليج - BBC",
       "title_en": "Global Economy 2026: A Year of Major Shocks in Gold and Oil Markets and Gulf Economies - BBC",
       "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5UlRGMUFGQ2VoWkx3UmliWmtFMzNxSE4zNlRObEhHWGhFeGVJVUN3MTNBZXpQbTV4ODV6RE9GSmpQZE92MUhLdlZBc3h1OWV1elpsajlMMldVcFFaTGfSAWNBVV95cUxNYmFPMFFVOEw4NGg1SnViR1hTRmVqOXllSF9DV2JvRzlCWVc5RmtyYU9DWlZURFhaNnRtdzF1dkgxLXhkYi1FYWtyZUVNX3Jybm1FNlp3N1VkY05IVUcxS21YeXc?oc=5",
       "source": "BBC",
       "published_at": "Mon, 28 Dec 2026 04:19:04 GMT"
+    },
+    {
+      "title_ar": "الأسواق اليوم | صعود الذهب وتراجع النفط في آخر تداولات 2026 - العربي الجديد",
+      "title_en": "Markets Today | Gold Rises and Oil Falls in the Last Trading Session of 2023 - Al-Araby Al-Jadeed",
+      "link": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxNZkF4cnh2WmVEQTVweTBhOUxQWGVoN0Jnbm5Qb1dacUpHSjVJemFEblpUUUlLUHJSX1hxWDN3YVNKVnpkSjVNc1hiYmxqQVFKdVM3UE4wMWFlbkRZcmVZa3dLbFIyZmlfRWFaOVBzY2dzV1loXzRFZ25DS0lQeU9wUS02MTVIbGVvdDFxUmVwa29OdWtjaWxyVFY2b3hHOWZ2TDBESE04TUJuSUplbkVDV0xKMTVFTWJaM285d19SN2t4bTZ5Z0laeV9FNEpRMWNOc0I0bkZhcDJHZk1KOXptSnhMbVNuQXE0Y20zUHduaU9ibWFNN3NLZF90Q1A0QTlpTkZabWVHdWpwTTFnMnpUeDRaM3RranlPYjRrcDFGMXVwX0NVSkVDZ1NpT1cyamwtTnlMejF4RUJ4VnRyRmwwX2VyS0ZaRHNSVDU0MW9rZ3dGUllvS2NWRzd1OGh0R1QyNjYwcFZqaFhmZDREYkR2NWFkYkFJbkZBVXhDTUtGT21BLTUzZXpBci1Vb2RKLU5sdGp1QVQ2NnRma2ZhUlp4U3lVNXRZNkpjdWFiYnNrLUtfbGpFYkxyYVVHQQ?oc=5",
+      "source": "العربي الجديد",
+      "published_at": "Wed, 30 Dec 2026 08:51:00 GMT"
     },
     {
       "title_ar": "ماذا حدث في الأسواق العالمية للذهب والدولار والنفط بنهاية الأسبوع؟ - Masrawy",
@@ -32,25 +32,25 @@
       "published_at": "Tue, 29 Dec 2026 07:41:26 GMT"
     },
     {
-      "title_ar": "الذهب عند أدنى مستوى في 14 شهرا والنفط يرتفع مع تصاعد مخاطر هرمز - الجزيرة نت",
-      "title_en": "Gold at 14-month low and oil rises as Strait of Hormuz risks escalate - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMizwJBVV95cUxNd2ZsejBjSUhKT09YUEpCRjlfZkxmLVg4ak5QUFpCQko2SFMxUmJDWEdPRjVrV2ZYXzRScGhwN092TzhPalB3TU5LbWFZVVBDRHZjbThidFBmdGItVXJFdHRuY2ptbFlabTZxRTlNMVBkdE9obEN4ZFFoZjhfT2VpVlJuM1BiMC1YTVRiTko3eXEwYUFnU2ZIRGVUQUxTNkN5bVp0UlE0YUdqWlBiX3pGYndUQzdObi16N3RWZ182ZVBVN2tYWmxLRU5vN1g0Q2ZCb3VrMkQyanhIc1FGR1VMX1Y4ZTZ1SG0zX1puVWE3WXhiVENzSy0xVk9zbTBIVDZNM1RpYVpSLXU4WVNLRDM1NjdVeW1WeDRDNEo2WEFScERPaUdGSV9YYUc4akhjT25YV2VGRWFmSHp4cHlONUp4blM5dEJrdGExVTZTVnBaRQ?oc=5",
-      "source": "الجزيرة نت",
-      "published_at": "Fri, 20 Nov 2026 08:00:00 GMT"
-    },
-    {
-      "title_ar": "تحديثات الأسواق العالمية: الأسهم، الذهب، النفط والدولار اليوم - annahar.com",
-      "title_en": "Global Market Updates: Stocks, Gold, Oil and the Dollar Today - annahar.com",
-      "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxORGJsUG05bEllRDBCSkw1SEtDc3ROUWsyWVA0b0syaWxDck5VcE81d19Eb2FJOVNIenJVQWg2MG9QanIwd2NSbDBMYzR2Tmp3V0EtWXpHV2ZqQlpUOE1TYkJYaDE0YlhiX3d5Vy1lQ1dGZUwyNzNfSHd3a2lDbFo5V1p0Z0VOYnkyU0ZsZUNZYnFWOFJzcFRHbXdwQmRUUnVuWlUzVTNLUnFQdGJ5OW50U3pYTGVLSWw2WDR5Zk9tYTZua1hBVWRoQ3RsanhIQmVvNVVsU0U4dzZzRk9CbmxRQkZ4QTc5UHBLdGh0T2htM3IyZ0tSU2Q1OVNPWjVRdmtybXhCWmJrc29nbmNpcGNWMVFmVUFua0E5M2hSdWQ2RklJOW14cWM4dXpfb21Id3c2R3BjOTUwcjRZWUotT1RuOWFzcXdmT2REaEh2Mlh5WXZLQmhwejBQV0tuNnNxeV9mbmNQdVZKVHJuaFp4eENoME5yRlNWaWZyN1hwRDAtdWs4U2JUOTFoN29EU3VvNkdYcXF1Ym01Wm5PbGNSSmRSNG1zZWkzR1lFQ09rczBheXZVQndCQy1pVW1mOTQ1Tnp1Z0pEa2FBQ2Z0UXFDNTFSbkk3MGN2Y2xCN2xrd05uX1c3bHc5d3pFWEhjd1NOWGdvY0lnNVJXQzFMNGZJdWtRbUZ3X0Nwd01rLUpkLTRR?oc=5",
-      "source": "annahar.com",
-      "published_at": "Sat, 05 Dec 2026 08:00:00 GMT"
-    },
-    {
       "title_ar": "النفط يتعافى والذهب يتراجع والدولار يواصل الصعود - عرب 48",
       "title_en": "Oil recovers, gold declines, and the dollar continues to rise - Arab48",
       "link": "https://news.google.com/rss/articles/CBMitgRBVV95cUxNMThsdnB0RjJxS0NCOW9QNkNYVElybDYtNmVodk04TVNpZlRjM09fZTdkY1h3NVNJdnQwel9NbU45WkJBMDdValRETlhDcXVyQmFlX0kyRGVLNmhYZUNuN0dQcFJCNjhpZGVnX0RxcjA3a2xtaGctNVUyeE5vZi1RQjFjeGFZbGY0NkZORHg1XzNPemk2T200Q0pzVndSdThrNEdMSlNBY29UZ2dxLVpLMGFWSmtnWWxhMFFBejBkZVZBVF8yOHJPdjh4a0Y1RjBPM1R6VEh6YUxQZk81NURXMkxzbkdQYTBMVXlqTHdSelMwWklibTRMLXJCdURPM0k4Zl9KMzNTcVhWWDNxb0VCZ2lmYUR1clVwUGRwRnNobng0enZYSUxsaEZCRnZOM01PLVM4THNDUEczU3ZrZnFnWndqa3k4c2o1eUZPaGRpS200dll2SHJUNkdhSWpSRUZ2cGQtd2NxNEJMVDVjbXFJd2FmNE45bzRZSzRWZFpWMHVtcm1WdlcyQy1jNWRiUkhIbldnbTJVYy1DWjNUZ25ubDZwNUxLb0IzM1Vkc0VqemI1S0J1clZqWXhaQ0hZQ3Ftd01QenNueEl0ZG9COVdob3QwdTJCbUhXUnBfaUcwbE5UcE9FcmFOM2VVbWZ0Q1Rxc3JUZW9iUmVjMWdfbDZNOE1xVnU0RFVleV92d1RpVWRZV1BPUjZ2OFRBeDBGNmI4SlprZWxzc0d2eVljLWVkSjJySDZrQdIBuwRBVV95cUxQOEhxSHZpWm5vOU0td3ZyRGduOW5PU1FwZWdUa2ZLR1BVclV0TTlHRjZUWFNDWl9NSnBiNzVWS0owNTV0MUVGRU9mdUtiUDgxaDRXM3lvWWR4TjA2VlVuMTlIZnJXeGpzcTNIZHVwNjVjX3htYktGYkVDSWhZOVU1cVN4NEtTV0J0QVZrOURNNzRQNUlTQlp6MURUYUVidE5DOGZXRUQ4ZnlFVHdDZ0FVTTUxNktYZXZrVjlDeXEtZ2IyUGVBZUVzaEl1QlZQcWRxbmZPT2ZwVklLTUN4ZXY4aE4wUjlXdi1qeUE4R2RxUGpDZndiR3pmVTk3MlNqdnBGMnE2aGw0endPcC1NR21fdjRVYkZHNHUxWkdwdDRBWkxDTGNSa3ZIRkJtdy1mSjNXOFZoMi0xY2kxZGlxZmhYaFJwQlIyNTluc1FpRjgwRERnc1RFQzBvZ0pmLXBfMXNzbDIzVkFuaTVOWUd3ekVaTTZGVnZuMWFJbjNsWEVCa3ctMWtzRjBxcnlEaXZ0VEJ6UG1KRGJBcVJ6TjdJeTV6d1BBR3FHVDV3MU45VkxLU1Jyek1hTGE5elRnTnhTRU1TTUhrdjNwREZJdGs4LXV5VjJDcWNneEtLN0FLYjI5WXBMVE5lZTJBZG9OMi1Pek5QbnRDdDhBRTNlc2t4NVJwcm1vbjNRb2R4VndGY0RCWnpncGlpT3h6UzVSVi1vU3p3OWZIaHpzWXVZR1Jjbm5sM09DamJ3Z1AzUWZr?oc=5",
       "source": "عرب 48",
-      "published_at": "Mon, 14 Dec 2026 05:45:00 GMT"
+      "published_at": "Mon, 14 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title_ar": "اقتصاد · شمس - shams.tv",
+      "title_en": "",
+      "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9SbGVmT0tBazJsQ3NSMXdhUXVvRFRFVk81ZHBxYmp0bVc1dVZzTHJ1X2d1NHI4SEIyVUJDTQ?oc=5",
+      "source": "shams.tv",
+      "published_at": "Tue, 22 Dec 2026 09:27:26 GMT"
+    },
+    {
+      "title_ar": "تحديثات أسعار النفط والذهب والعملات في الأسواق العالمية اليوم - annahar.com",
+      "title_en": "",
+      "link": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxQTmFQWGtaaGRHcEd3YnQwandvemNFdll5d0FMeWdUb0REZVdVOVBZR0RkTEczNHp4ZnJ5RXNPT05vU2dtSXpncnRvYng4NUtLN0JjamE5SjVVaHhsbzZxeXViSThjYVgzbjFRTHgtRS1FcmhjdnBJcWhpaXVjRjNLQ20xWldKLUU1clhzbDdCMzNwUW82anVNQzlQUnEzbDVLV1lXSGVNeHlqdDVyVjE5WmV6THNaZ0c2LWlwRDgtdzV6TXNyNDJJZlVJM1lrOEo2SllDWWlYdmd2Z2hVRUd2VEg0WFVRNUo5VFB1a0RzeTQ4dVUzLXBITXlVMU1SYkJYcEdhVzVjdjAtNUdzMTV2MGlnX1o2aTFIbW5lLUhjMV9YeXVEN2l5ZmFydFhDMnpYdkNRN2Y2WktTbFhVTHp1MUpxVXFDRjFBYV9OQ3pOeXMtYkZDQ0JPS1RGS0hyaTVMVW9ZWklZUXpPeDFmUDBiOXhNUlJIamtzSFVfeUhCdTU0b3lnWm9YQTM2UzZPY2N3YTNRc0Z3NGNsR0Q0QnpFbUpjM0h4enBYRHNEUmxBRVVKZUR3cVZMRG1LNWZ5ZUtsS00yYVpUQnNXeTRDNnBCZGRuNXFLYjA5c1QzQWFySTVxWVZYam9yQjc2WWpKVTgxWFVBVjJEeHFza1JNb0ZaalkzdENBTGZlMGNOU3RDYnd4NmdWdmpUNUprT3Itd3JiSUVUb1VMT0d4QTV0WjVNUExNR1ZZTjhyNTR6NzhBNzNKXzhsMmZOb1RyX2MyY1M3MC1tV2Nn?oc=5",
+      "source": "annahar.com",
+      "published_at": "Mon, 14 Dec 2026 08:00:00 GMT"
     },
     {
       "title_ar": "النفط والذهب يرتفعان في التعاملات الآسيوية وسط توقعات بخسائر شهرية - aleqtsad.org",
