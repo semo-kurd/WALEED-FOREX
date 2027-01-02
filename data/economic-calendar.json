@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:03:27.272732+00:00",
+  "updated_at": "2027-01-02T05:57:13.460446+00:00",
   "source": "Fair Economy / Forex Factory",
   "events": [
     {
@@ -340,6 +340,15 @@
       "country": "USD",
       "date": "2027-01-01T08:00:00-05:00",
       "impact": "Holiday",
+      "forecast": "",
+      "previous": "",
+      "actual": ""
+    },
+    {
+      "title": "President Trump Speaks",
+      "country": "USD",
+      "date": "2027-01-02T09:00:00-05:00",
+      "impact": "Medium",
       "forecast": "",
       "previous": "",
       "actual": ""
